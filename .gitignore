@@ -1,0 +1,47 @@
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and Streamlit secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs and temporary/editor files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local development copies and timestamped app backups
+/app.py.backup-*
+/app_redesign_test.py
+
+# Legacy and duplicate materials kept locally
+/Archive/
+
+# Local test dependencies
+/.local-runtime/
+
+# Superseded images retained for local reference
+/assets/welcome-studio-artist.jpg
+/assets/editorial/justin-bieber.jpg
+
+# Source chart archives and research workbooks stay in the academic workspace.
+*.xlsx
+*.twb
+*.twbx
+*.gz
+/data/*.csv

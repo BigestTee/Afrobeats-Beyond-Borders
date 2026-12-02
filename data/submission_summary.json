@@ -1,0 +1,4899 @@
+{
+  "coverage": {
+    "spotify_rows": 324800,
+    "spotify_ids": 31376,
+    "spotify_markets": 38,
+    "spotify_dates": 146,
+    "first": "2024-01-04",
+    "last": "2026-10-15",
+    "catalogue": 57,
+    "catalogue_ids": 68,
+    "raw_panel_rows": 939,
+    "duplicate_panel_rows": 0,
+    "country_observations": 930,
+    "country_markets": 27,
+    "global_observations": 9,
+    "missing_spotify_credit_rows": 43,
+    "metadata_ids": 68,
+    "verified_ids": 68,
+    "confirmed_ranks": 939,
+    "eligible_dates": 37,
+    "eligible_first": "2024-01-04",
+    "eligible_last": "2026-10-08"
+  },
+  "artists": [
+    {
+      "artist": "Adekunle Gold",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-10",
+      "last": "2026-04",
+      "hhi": 1.0,
+      "share": 0.162162162162162
+    },
+    {
+      "artist": "Asake",
+      "dates": 20,
+      "countries": 3,
+      "first": "2024-07",
+      "last": "2026-10",
+      "hhi": 0.830578512396694,
+      "share": 0.540540540540541
+    },
+    {
+      "artist": "Aya Nakamura",
+      "dates": 10,
+      "countries": 6,
+      "first": "2024-02",
+      "last": "2026-10",
+      "hhi": 0.217959183673469,
+      "share": 0.27027027027027
+    },
+    {
+      "artist": "Ayra Starr",
+      "dates": 11,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2025-06",
+      "hhi": 0.608888888888889,
+      "share": 0.297297297297297
+    },
+    {
+      "artist": "BNXN",
+      "dates": 2,
+      "countries": 1,
+      "first": "2025-01",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "share": 0.054054054054054
+    },
+    {
+      "artist": "Bella Shmurda",
+      "dates": 7,
+      "countries": 1,
+      "first": "2025-04",
+      "last": "2025-10",
+      "hhi": 1.0,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Blaqbonez",
+      "dates": 1,
+      "countries": 1,
+      "first": "2026-10",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Burna Boy",
+      "dates": 10,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2025-06",
+      "hhi": 1.0,
+      "share": 0.27027027027027
+    },
+    {
+      "artist": "Central Cee",
+      "dates": 1,
+      "countries": 1,
+      "first": "2024-07",
+      "last": "2024-07",
+      "hhi": 1.0,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Chike",
+      "dates": 8,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2024-07",
+      "hhi": 0.526627218934911,
+      "share": 0.216216216216216
+    },
+    {
+      "artist": "DYSTINCT",
+      "dates": 31,
+      "countries": 6,
+      "first": "2024-05",
+      "last": "2026-09",
+      "hhi": 0.23992438563327,
+      "share": 0.837837837837838
+    },
+    {
+      "artist": "Davido",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-03",
+      "last": "2025-08",
+      "hhi": 1.0,
+      "share": 0.162162162162162
+    },
+    {
+      "artist": "DopeNation",
+      "dates": 8,
+      "countries": 5,
+      "first": "2026-03",
+      "last": "2026-10",
+      "hhi": 0.263157894736842,
+      "share": 0.216216216216216
+    },
+    {
+      "artist": "FOLA",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-04",
+      "last": "2025-09",
+      "hhi": 1.0,
+      "share": 0.162162162162162
+    },
+    {
+      "artist": "Fireboy DML",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-09",
+      "last": "2025-01",
+      "hhi": 1.0,
+      "share": 0.135135135135135
+    },
+    {
+      "artist": "GIMS",
+      "dates": 37,
+      "countries": 13,
+      "first": "2024-01",
+      "last": "2026-10",
+      "hhi": 0.140042223786066,
+      "share": 1.0
+    },
+    {
+      "artist": "Gunna",
+      "dates": 7,
+      "countries": 18,
+      "first": "2024-03",
+      "last": "2024-09",
+      "hhi": 0.085463842220599,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Kizz Daniel",
+      "dates": 18,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2025-10",
+      "hhi": 1.0,
+      "share": 0.486486486486486
+    },
+    {
+      "artist": "La Mano 1.9",
+      "dates": 16,
+      "countries": 4,
+      "first": "2025-08",
+      "last": "2026-10",
+      "hhi": 0.255386383223212,
+      "share": 0.432432432432432
+    },
+    {
+      "artist": "La Rvfleuze",
+      "dates": 6,
+      "countries": 6,
+      "first": "2026-05",
+      "last": "2026-10",
+      "hhi": 0.204389574759945,
+      "share": 0.162162162162162
+    },
+    {
+      "artist": "Lossa",
+      "dates": 11,
+      "countries": 4,
+      "first": "2024-02",
+      "last": "2024-11",
+      "hhi": 0.330812854442344,
+      "share": 0.297297297297297
+    },
+    {
+      "artist": "Mohbad",
+      "dates": 8,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2024-07",
+      "hhi": 0.526627218934911,
+      "share": 0.216216216216216
+    },
+    {
+      "artist": "Morad",
+      "dates": 20,
+      "countries": 12,
+      "first": "2024-01",
+      "last": "2025-08",
+      "hhi": 0.122066170232821,
+      "share": 0.540540540540541
+    },
+    {
+      "artist": "ODUMODUBLVCK",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-06",
+      "last": "2025-10",
+      "hhi": 1.0,
+      "share": 0.135135135135135
+    },
+    {
+      "artist": "OMAH LAY",
+      "dates": 29,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2026-03",
+      "hhi": 0.935555555555556,
+      "share": 0.783783783783784
+    },
+    {
+      "artist": "Olamide",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-11",
+      "last": "2026-04",
+      "hhi": 1.0,
+      "share": 0.135135135135135
+    },
+    {
+      "artist": "Rema",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-08",
+      "last": "2026-01",
+      "hhi": 1.0,
+      "share": 0.135135135135135
+    },
+    {
+      "artist": "Ruger",
+      "dates": 1,
+      "countries": 1,
+      "first": "2025-12",
+      "last": "2025-12",
+      "hhi": 1.0,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "SativaMusic",
+      "dates": 20,
+      "countries": 12,
+      "first": "2024-01",
+      "last": "2025-08",
+      "hhi": 0.122066170232821,
+      "share": 0.540540540540541
+    },
+    {
+      "artist": "Seyi Vibez",
+      "dates": 12,
+      "countries": 1,
+      "first": "2025-05",
+      "last": "2026-03",
+      "hhi": 1.0,
+      "share": 0.324324324324324
+    },
+    {
+      "artist": "Shallipopi",
+      "dates": 16,
+      "countries": 2,
+      "first": "2024-11",
+      "last": "2026-01",
+      "hhi": 0.603305785123967,
+      "share": 0.432432432432432
+    },
+    {
+      "artist": "Skillibeng",
+      "dates": 7,
+      "countries": 18,
+      "first": "2024-03",
+      "last": "2024-09",
+      "hhi": 0.085463842220599,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Tems",
+      "dates": 29,
+      "countries": 7,
+      "first": "2024-01",
+      "last": "2026-10",
+      "hhi": 0.278688524590164,
+      "share": 0.783783783783784
+    },
+    {
+      "artist": "Tiakola",
+      "dates": 6,
+      "countries": 1,
+      "first": "2026-05",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "share": 0.162162162162162
+    },
+    {
+      "artist": "Travis Scott",
+      "dates": 9,
+      "countries": 3,
+      "first": "2024-08",
+      "last": "2025-03",
+      "hhi": 0.685950413223141,
+      "share": 0.243243243243243
+    },
+    {
+      "artist": "Tyla",
+      "dates": 30,
+      "countries": 25,
+      "first": "2024-01",
+      "last": "2026-04",
+      "hhi": 0.065424467735674,
+      "share": 0.810810810810811
+    },
+    {
+      "artist": "Victony",
+      "dates": 7,
+      "countries": 2,
+      "first": "2024-02",
+      "last": "2026-08",
+      "hhi": 0.78125,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Wizkid",
+      "dates": 10,
+      "countries": 1,
+      "first": "2026-01",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "share": 0.27027027027027
+    },
+    {
+      "artist": "YG Marley",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-04",
+      "last": "2025-08",
+      "hhi": 1.0,
+      "share": 0.135135135135135
+    },
+    {
+      "artist": "Young Jonn",
+      "dates": 9,
+      "countries": 1,
+      "first": "2024-12",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "share": 0.243243243243243
+    }
+  ],
+  "tracks": [
+    {
+      "track": "AMA · Seyi Vibez",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-12",
+      "last": "2026-03",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "dates": 9,
+      "countries": 3,
+      "first": "2024-08",
+      "last": "2025-03",
+      "hhi": 0.685950413223141,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 2
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-06",
+      "last": "2025-10",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-02",
+      "last": "2025-06",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-04",
+      "last": "2025-08",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "dates": 6,
+      "countries": 1,
+      "first": "2026-05",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Be There Still · Davido",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-03",
+      "last": "2025-08",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2024-04",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "dates": 7,
+      "countries": 25,
+      "first": "2025-11",
+      "last": "2026-04",
+      "hhi": 0.04848725062756,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 24
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "dates": 4,
+      "countries": 2,
+      "first": "2024-02",
+      "last": "2024-05",
+      "hhi": 0.5,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-04",
+      "last": "2025-09",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2024-04",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-06",
+      "last": "2024-10",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "dates": 8,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2024-07",
+      "hhi": 0.526627218934911,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "dates": 5,
+      "countries": 1,
+      "first": "2026-06",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Everything · Victony",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-02",
+      "last": "2024-06",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Formation · Adekunle Gold | Olamide",
+      "dates": 1,
+      "countries": 1,
+      "first": "2026-04",
+      "last": "2026-04",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "HAPPY SONG · Seyi Vibez",
+      "dates": 1,
+      "countries": 1,
+      "first": "2025-12",
+      "last": "2025-12",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "dates": 29,
+      "countries": 2,
+      "first": "2024-01",
+      "last": "2026-03",
+      "hhi": 0.935555555555556,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 1
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-11",
+      "last": "2026-02",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "dates": 4,
+      "countries": 4,
+      "first": "2024-02",
+      "last": "2024-04",
+      "hhi": 0.34375,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 4
+    },
+    {
+      "track": "IKEBE 3000 · Blaqbonez | Asake",
+      "dates": 1,
+      "countries": 1,
+      "first": "2026-10",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "IS IT · Tyla",
+      "dates": 4,
+      "countries": 2,
+      "first": "2025-07",
+      "last": "2025-10",
+      "hhi": 0.68,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 2
+    },
+    {
+      "track": "If You Like · BNXN",
+      "dates": 1,
+      "countries": 1,
+      "first": "2026-10",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "dates": 10,
+      "countries": 1,
+      "first": "2026-01",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "dates": 7,
+      "countries": 18,
+      "first": "2024-03",
+      "last": "2024-09",
+      "hhi": 0.085463842220599,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 17
+    },
+    {
+      "track": "KELEBU · Rema",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-08",
+      "last": "2026-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "dates": 8,
+      "countries": 5,
+      "first": "2026-03",
+      "last": "2026-10",
+      "hhi": 0.263157894736842,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 5
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "dates": 11,
+      "countries": 4,
+      "first": "2024-02",
+      "last": "2024-11",
+      "hhi": 0.330812854442344,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 4
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "dates": 7,
+      "countries": 2,
+      "first": "2025-03",
+      "last": "2025-09",
+      "hhi": 0.502958579881657,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "dates": 11,
+      "countries": 6,
+      "first": "2024-05",
+      "last": "2025-08",
+      "hhi": 0.296786389413989,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 5
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-10",
+      "last": "2026-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "dates": 4,
+      "countries": 1,
+      "first": "2024-10",
+      "last": "2025-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Me & U · Tems",
+      "dates": 23,
+      "countries": 6,
+      "first": "2024-01",
+      "last": "2026-10",
+      "hhi": 0.363980530016225,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 5
+    },
+    {
+      "track": "Muhammad Ali (Can't Relate) · Ruger",
+      "dates": 1,
+      "countries": 1,
+      "first": "2025-12",
+      "last": "2025-12",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "NINAO · GIMS",
+      "dates": 21,
+      "countries": 9,
+      "first": "2025-02",
+      "last": "2026-09",
+      "hhi": 0.185801826800786,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 9
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "dates": 6,
+      "countries": 1,
+      "first": "2025-09",
+      "last": "2026-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "No Spoil My Steeze · BNXN",
+      "dates": 1,
+      "countries": 1,
+      "first": "2025-01",
+      "last": "2025-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Online · BNXN",
+      "dates": 1,
+      "countries": 1,
+      "first": "2026-10",
+      "last": "2026-10",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "dates": 4,
+      "countries": 1,
+      "first": "2024-11",
+      "last": "2025-02",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "dates": 16,
+      "countries": 4,
+      "first": "2025-08",
+      "last": "2026-10",
+      "hhi": 0.255386383223212,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 4
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "dates": 10,
+      "countries": 16,
+      "first": "2024-11",
+      "last": "2025-07",
+      "hhi": 0.1,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 15
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-05",
+      "last": "2025-09",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2024-04",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-10",
+      "last": "2026-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "SLICK · Victony",
+      "dates": 2,
+      "countries": 2,
+      "first": "2026-07",
+      "last": "2026-08",
+      "hhi": 0.555555555555556,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "dates": 31,
+      "countries": 6,
+      "first": "2024-05",
+      "last": "2026-09",
+      "hhi": 0.23992438563327,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 6
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "dates": 6,
+      "countries": 6,
+      "first": "2026-05",
+      "last": "2026-10",
+      "hhi": 0.204389574759945,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 6
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "dates": 20,
+      "countries": 12,
+      "first": "2024-01",
+      "last": "2025-08",
+      "hhi": 0.122066170232821,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 12
+    },
+    {
+      "track": "Sooner · Young Jonn",
+      "dates": 4,
+      "countries": 1,
+      "first": "2024-12",
+      "last": "2025-02",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Ten Times · Young Jonn",
+      "dates": 1,
+      "countries": 1,
+      "first": "2025-01",
+      "last": "2025-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "dates": 8,
+      "countries": 3,
+      "first": "2024-01",
+      "last": "2024-07",
+      "hhi": 0.66,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 3
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-01",
+      "last": "2024-04",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Update · Burna Boy",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-02",
+      "last": "2025-06",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "dates": 5,
+      "countries": 1,
+      "first": "2025-12",
+      "last": "2026-03",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "Wave · Asake | Central Cee",
+      "dates": 1,
+      "countries": 1,
+      "first": "2024-07",
+      "last": "2024-07",
+      "hhi": 1.0,
+      "credit_type": "Multiple artist credits",
+      "outside_nigeria": 0
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "dates": 5,
+      "countries": 1,
+      "first": "2024-09",
+      "last": "2025-01",
+      "hhi": 1.0,
+      "credit_type": "One artist credit",
+      "outside_nigeria": 0
+    }
+  ],
+  "artist_markets": [
+    {
+      "artist": "Adekunle Gold",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "artist": "Asake",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.045454545454545
+    },
+    {
+      "artist": "Asake",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.045454545454545
+    },
+    {
+      "artist": "Asake",
+      "cc": "ng",
+      "dates": 20,
+      "share": 0.909090909090909
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.028571428571429
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "be",
+      "dates": 7,
+      "share": 0.2
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "ch",
+      "dates": 7,
+      "share": 0.2
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "de",
+      "dates": 2,
+      "share": 0.057142857142857
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "fr",
+      "dates": 10,
+      "share": 0.285714285714286
+    },
+    {
+      "artist": "Aya Nakamura",
+      "cc": "lu",
+      "dates": 8,
+      "share": 0.228571428571429
+    },
+    {
+      "artist": "Ayra Starr",
+      "cc": "ng",
+      "dates": 11,
+      "share": 0.733333333333333
+    },
+    {
+      "artist": "Ayra Starr",
+      "cc": "nl",
+      "dates": 4,
+      "share": 0.266666666666667
+    },
+    {
+      "artist": "BNXN",
+      "cc": "ng",
+      "dates": 2,
+      "share": 1.0
+    },
+    {
+      "artist": "Bella Shmurda",
+      "cc": "ng",
+      "dates": 7,
+      "share": 1.0
+    },
+    {
+      "artist": "Blaqbonez",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "artist": "Burna Boy",
+      "cc": "ng",
+      "dates": 10,
+      "share": 1.0
+    },
+    {
+      "artist": "Central Cee",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "artist": "Chike",
+      "cc": "ng",
+      "dates": 8,
+      "share": 0.615384615384615
+    },
+    {
+      "artist": "Chike",
+      "cc": "za",
+      "dates": 5,
+      "share": 0.384615384615385
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "be",
+      "dates": 31,
+      "share": 0.269565217391304
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "ch",
+      "dates": 20,
+      "share": 0.173913043478261
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "fr",
+      "dates": 31,
+      "share": 0.269565217391304
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "lu",
+      "dates": 29,
+      "share": 0.252173913043478
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.026086956521739
+    },
+    {
+      "artist": "DYSTINCT",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.008695652173913
+    },
+    {
+      "artist": "Davido",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "artist": "DopeNation",
+      "cc": "be",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "artist": "DopeNation",
+      "cc": "ch",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "artist": "DopeNation",
+      "cc": "fr",
+      "dates": 2,
+      "share": 0.105263157894737
+    },
+    {
+      "artist": "DopeNation",
+      "cc": "lu",
+      "dates": 8,
+      "share": 0.421052631578947
+    },
+    {
+      "artist": "DopeNation",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "artist": "FOLA",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "artist": "Fireboy DML",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "artist": "GIMS",
+      "cc": "at",
+      "dates": 7,
+      "share": 0.03448275862069
+    },
+    {
+      "artist": "GIMS",
+      "cc": "be",
+      "dates": 37,
+      "share": 0.182266009852217
+    },
+    {
+      "artist": "GIMS",
+      "cc": "ch",
+      "dates": 33,
+      "share": 0.16256157635468
+    },
+    {
+      "artist": "GIMS",
+      "cc": "de",
+      "dates": 8,
+      "share": 0.039408866995074
+    },
+    {
+      "artist": "GIMS",
+      "cc": "dk",
+      "dates": 1,
+      "share": 0.004926108374384
+    },
+    {
+      "artist": "GIMS",
+      "cc": "es",
+      "dates": 4,
+      "share": 0.019704433497537
+    },
+    {
+      "artist": "GIMS",
+      "cc": "fr",
+      "dates": 37,
+      "share": 0.182266009852217
+    },
+    {
+      "artist": "GIMS",
+      "cc": "it",
+      "dates": 5,
+      "share": 0.024630541871921
+    },
+    {
+      "artist": "GIMS",
+      "cc": "lu",
+      "dates": 37,
+      "share": 0.182266009852217
+    },
+    {
+      "artist": "GIMS",
+      "cc": "nl",
+      "dates": 13,
+      "share": 0.064039408866995
+    },
+    {
+      "artist": "GIMS",
+      "cc": "pt",
+      "dates": 15,
+      "share": 0.073891625615764
+    },
+    {
+      "artist": "GIMS",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.004926108374384
+    },
+    {
+      "artist": "GIMS",
+      "cc": "se",
+      "dates": 5,
+      "share": 0.024630541871921
+    },
+    {
+      "artist": "Gunna",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "au",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "be",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "ca",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "ch",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "de",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "dk",
+      "dates": 2,
+      "share": 0.054054054054054
+    },
+    {
+      "artist": "Gunna",
+      "cc": "gb",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "ie",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "is",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "lu",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "ng",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Gunna",
+      "cc": "no",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "nz",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Gunna",
+      "cc": "za",
+      "dates": 7,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Kizz Daniel",
+      "cc": "ng",
+      "dates": 18,
+      "share": 1.0
+    },
+    {
+      "artist": "La Mano 1.9",
+      "cc": "be",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "artist": "La Mano 1.9",
+      "cc": "ch",
+      "dates": 11,
+      "share": 0.186440677966102
+    },
+    {
+      "artist": "La Mano 1.9",
+      "cc": "fr",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "artist": "La Mano 1.9",
+      "cc": "lu",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.037037037037037
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "be",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "ch",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "de",
+      "dates": 2,
+      "share": 0.074074074074074
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "fr",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "artist": "La Rvfleuze",
+      "cc": "lu",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "artist": "Lossa",
+      "cc": "be",
+      "dates": 5,
+      "share": 0.217391304347826
+    },
+    {
+      "artist": "Lossa",
+      "cc": "ch",
+      "dates": 2,
+      "share": 0.08695652173913
+    },
+    {
+      "artist": "Lossa",
+      "cc": "fr",
+      "dates": 11,
+      "share": 0.478260869565217
+    },
+    {
+      "artist": "Lossa",
+      "cc": "lu",
+      "dates": 5,
+      "share": 0.217391304347826
+    },
+    {
+      "artist": "Mohbad",
+      "cc": "ng",
+      "dates": 8,
+      "share": 0.615384615384615
+    },
+    {
+      "artist": "Mohbad",
+      "cc": "za",
+      "dates": 5,
+      "share": 0.384615384615385
+    },
+    {
+      "artist": "Morad",
+      "cc": "at",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "artist": "Morad",
+      "cc": "be",
+      "dates": 12,
+      "share": 0.116504854368932
+    },
+    {
+      "artist": "Morad",
+      "cc": "ch",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "artist": "Morad",
+      "cc": "de",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "artist": "Morad",
+      "cc": "es",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "artist": "Morad",
+      "cc": "fr",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "artist": "Morad",
+      "cc": "it",
+      "dates": 5,
+      "share": 0.048543689320388
+    },
+    {
+      "artist": "Morad",
+      "cc": "lu",
+      "dates": 17,
+      "share": 0.16504854368932
+    },
+    {
+      "artist": "Morad",
+      "cc": "nl",
+      "dates": 7,
+      "share": 0.067961165048544
+    },
+    {
+      "artist": "Morad",
+      "cc": "pt",
+      "dates": 15,
+      "share": 0.145631067961165
+    },
+    {
+      "artist": "Morad",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.009708737864078
+    },
+    {
+      "artist": "Morad",
+      "cc": "se",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "artist": "ODUMODUBLVCK",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "artist": "OMAH LAY",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.033333333333333
+    },
+    {
+      "artist": "OMAH LAY",
+      "cc": "ng",
+      "dates": 29,
+      "share": 0.966666666666667
+    },
+    {
+      "artist": "Olamide",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "artist": "Rema",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "artist": "Ruger",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "at",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "be",
+      "dates": 12,
+      "share": 0.116504854368932
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "ch",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "de",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "es",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "fr",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "it",
+      "dates": 5,
+      "share": 0.048543689320388
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "lu",
+      "dates": 17,
+      "share": 0.16504854368932
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "nl",
+      "dates": 7,
+      "share": 0.067961165048544
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "pt",
+      "dates": 15,
+      "share": 0.145631067961165
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.009708737864078
+    },
+    {
+      "artist": "SativaMusic",
+      "cc": "se",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "artist": "Seyi Vibez",
+      "cc": "ng",
+      "dates": 12,
+      "share": 1.0
+    },
+    {
+      "artist": "Shallipopi",
+      "cc": "ng",
+      "dates": 16,
+      "share": 0.727272727272727
+    },
+    {
+      "artist": "Shallipopi",
+      "cc": "za",
+      "dates": 6,
+      "share": 0.272727272727273
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "au",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "be",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "ca",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "ch",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "de",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "dk",
+      "dates": 2,
+      "share": 0.054054054054054
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "gb",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "ie",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "is",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "lu",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "ng",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "no",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "nz",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "artist": "Skillibeng",
+      "cc": "za",
+      "dates": 7,
+      "share": 0.189189189189189
+    },
+    {
+      "artist": "Tems",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.016393442622951
+    },
+    {
+      "artist": "Tems",
+      "cc": "gb",
+      "dates": 5,
+      "share": 0.081967213114754
+    },
+    {
+      "artist": "Tems",
+      "cc": "lu",
+      "dates": 4,
+      "share": 0.065573770491803
+    },
+    {
+      "artist": "Tems",
+      "cc": "ng",
+      "dates": 21,
+      "share": 0.344262295081967
+    },
+    {
+      "artist": "Tems",
+      "cc": "nl",
+      "dates": 4,
+      "share": 0.065573770491803
+    },
+    {
+      "artist": "Tems",
+      "cc": "pt",
+      "dates": 3,
+      "share": 0.049180327868852
+    },
+    {
+      "artist": "Tems",
+      "cc": "za",
+      "dates": 23,
+      "share": 0.377049180327869
+    },
+    {
+      "artist": "Tiakola",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "artist": "Travis Scott",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.090909090909091
+    },
+    {
+      "artist": "Travis Scott",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.090909090909091
+    },
+    {
+      "artist": "Travis Scott",
+      "cc": "ng",
+      "dates": 9,
+      "share": 0.818181818181818
+    },
+    {
+      "artist": "Tyla",
+      "cc": "at",
+      "dates": 6,
+      "share": 0.032786885245902
+    },
+    {
+      "artist": "Tyla",
+      "cc": "au",
+      "dates": 9,
+      "share": 0.049180327868852
+    },
+    {
+      "artist": "Tyla",
+      "cc": "be",
+      "dates": 9,
+      "share": 0.049180327868852
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ca",
+      "dates": 9,
+      "share": 0.049180327868852
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ch",
+      "dates": 9,
+      "share": 0.049180327868852
+    },
+    {
+      "artist": "Tyla",
+      "cc": "de",
+      "dates": 7,
+      "share": 0.038251366120219
+    },
+    {
+      "artist": "Tyla",
+      "cc": "dk",
+      "dates": 7,
+      "share": 0.038251366120219
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ee",
+      "dates": 2,
+      "share": 0.010928961748634
+    },
+    {
+      "artist": "Tyla",
+      "cc": "fi",
+      "dates": 1,
+      "share": 0.005464480874317
+    },
+    {
+      "artist": "Tyla",
+      "cc": "fr",
+      "dates": 6,
+      "share": 0.032786885245902
+    },
+    {
+      "artist": "Tyla",
+      "cc": "gb",
+      "dates": 13,
+      "share": 0.07103825136612
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ie",
+      "dates": 5,
+      "share": 0.027322404371585
+    },
+    {
+      "artist": "Tyla",
+      "cc": "is",
+      "dates": 3,
+      "share": 0.016393442622951
+    },
+    {
+      "artist": "Tyla",
+      "cc": "kr",
+      "dates": 2,
+      "share": 0.010928961748634
+    },
+    {
+      "artist": "Tyla",
+      "cc": "lu",
+      "dates": 12,
+      "share": 0.065573770491803
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ng",
+      "dates": 7,
+      "share": 0.038251366120219
+    },
+    {
+      "artist": "Tyla",
+      "cc": "nl",
+      "dates": 11,
+      "share": 0.060109289617486
+    },
+    {
+      "artist": "Tyla",
+      "cc": "no",
+      "dates": 6,
+      "share": 0.032786885245902
+    },
+    {
+      "artist": "Tyla",
+      "cc": "nz",
+      "dates": 13,
+      "share": 0.07103825136612
+    },
+    {
+      "artist": "Tyla",
+      "cc": "pe",
+      "dates": 1,
+      "share": 0.005464480874317
+    },
+    {
+      "artist": "Tyla",
+      "cc": "pt",
+      "dates": 4,
+      "share": 0.021857923497268
+    },
+    {
+      "artist": "Tyla",
+      "cc": "ro",
+      "dates": 3,
+      "share": 0.016393442622951
+    },
+    {
+      "artist": "Tyla",
+      "cc": "se",
+      "dates": 6,
+      "share": 0.032786885245902
+    },
+    {
+      "artist": "Tyla",
+      "cc": "us",
+      "dates": 2,
+      "share": 0.010928961748634
+    },
+    {
+      "artist": "Tyla",
+      "cc": "za",
+      "dates": 30,
+      "share": 0.163934426229508
+    },
+    {
+      "artist": "Victony",
+      "cc": "ng",
+      "dates": 7,
+      "share": 0.875
+    },
+    {
+      "artist": "Victony",
+      "cc": "nl",
+      "dates": 1,
+      "share": 0.125
+    },
+    {
+      "artist": "Wizkid",
+      "cc": "ng",
+      "dates": 10,
+      "share": 1.0
+    },
+    {
+      "artist": "YG Marley",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "artist": "Young Jonn",
+      "cc": "ng",
+      "dates": 9,
+      "share": 1.0
+    }
+  ],
+  "track_markets": [
+    {
+      "track": "AMA · Seyi Vibez",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.090909090909091
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.090909090909091
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "cc": "ng",
+      "dates": 9,
+      "share": 0.818181818181818
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "track": "Be There Still · Davido",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "at",
+      "dates": 3,
+      "share": 0.03448275862069
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "au",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "be",
+      "dates": 6,
+      "share": 0.068965517241379
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ca",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ch",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "de",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "dk",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ee",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "fi",
+      "dates": 1,
+      "share": 0.011494252873563
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "fr",
+      "dates": 6,
+      "share": 0.068965517241379
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "gb",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ie",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "is",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "kr",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "lu",
+      "dates": 6,
+      "share": 0.068965517241379
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ng",
+      "dates": 3,
+      "share": 0.03448275862069
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "nl",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "no",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "nz",
+      "dates": 4,
+      "share": 0.045977011494253
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "pe",
+      "dates": 1,
+      "share": 0.011494252873563
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "pt",
+      "dates": 3,
+      "share": 0.03448275862069
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "ro",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "se",
+      "dates": 5,
+      "share": 0.057471264367816
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "us",
+      "dates": 2,
+      "share": 0.022988505747126
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "cc": "za",
+      "dates": 7,
+      "share": 0.080459770114943
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "cc": "ng",
+      "dates": 4,
+      "share": 0.5
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "cc": "nl",
+      "dates": 4,
+      "share": 0.5
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "cc": "ng",
+      "dates": 8,
+      "share": 0.615384615384615
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "cc": "za",
+      "dates": 5,
+      "share": 0.384615384615385
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Everything · Victony",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Formation · Adekunle Gold | Olamide",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "HAPPY SONG · Seyi Vibez",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.033333333333333
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "cc": "ng",
+      "dates": 29,
+      "share": 0.966666666666667
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "cc": "be",
+      "dates": 1,
+      "share": 0.125
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.125
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "cc": "fr",
+      "dates": 4,
+      "share": 0.5
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "cc": "lu",
+      "dates": 2,
+      "share": 0.25
+    },
+    {
+      "track": "IKEBE 3000 · Blaqbonez | Asake",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "IS IT · Tyla",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.2
+    },
+    {
+      "track": "IS IT · Tyla",
+      "cc": "za",
+      "dates": 4,
+      "share": 0.8
+    },
+    {
+      "track": "If You Like · BNXN",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "cc": "ng",
+      "dates": 10,
+      "share": 1.0
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "au",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "be",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "ca",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "ch",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "de",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "dk",
+      "dates": 2,
+      "share": 0.054054054054054
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "gb",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "ie",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "is",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "lu",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "ng",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.081081081081081
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "no",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "nz",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.027027027027027
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "cc": "za",
+      "dates": 7,
+      "share": 0.189189189189189
+    },
+    {
+      "track": "KELEBU · Rema",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "cc": "be",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "cc": "ch",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "cc": "fr",
+      "dates": 2,
+      "share": 0.105263157894737
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "cc": "lu",
+      "dates": 8,
+      "share": 0.421052631578947
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.157894736842105
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "cc": "be",
+      "dates": 5,
+      "share": 0.217391304347826
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "cc": "ch",
+      "dates": 2,
+      "share": 0.08695652173913
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "cc": "fr",
+      "dates": 11,
+      "share": 0.478260869565217
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "cc": "lu",
+      "dates": 5,
+      "share": 0.217391304347826
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "cc": "ng",
+      "dates": 7,
+      "share": 0.538461538461538
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "cc": "za",
+      "dates": 6,
+      "share": 0.461538461538462
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "ch",
+      "dates": 1,
+      "share": 0.043478260869565
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "gb",
+      "dates": 4,
+      "share": 0.173913043478261
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "lu",
+      "dates": 1,
+      "share": 0.043478260869565
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "ng",
+      "dates": 11,
+      "share": 0.478260869565217
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.130434782608696
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "cc": "za",
+      "dates": 3,
+      "share": 0.130434782608696
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "cc": "ng",
+      "dates": 4,
+      "share": 1.0
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "gb",
+      "dates": 1,
+      "share": 0.023255813953488
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "lu",
+      "dates": 3,
+      "share": 0.069767441860465
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "ng",
+      "dates": 13,
+      "share": 0.302325581395349
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "nl",
+      "dates": 1,
+      "share": 0.023255813953488
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "pt",
+      "dates": 3,
+      "share": 0.069767441860465
+    },
+    {
+      "track": "Me & U · Tems",
+      "cc": "za",
+      "dates": 22,
+      "share": 0.511627906976744
+    },
+    {
+      "track": "Muhammad Ali (Can't Relate) · Ruger",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "at",
+      "dates": 4,
+      "share": 0.043010752688172
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "be",
+      "dates": 21,
+      "share": 0.225806451612903
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "ch",
+      "dates": 15,
+      "share": 0.161290322580645
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "de",
+      "dates": 4,
+      "share": 0.043010752688172
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "dk",
+      "dates": 1,
+      "share": 0.010752688172043
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "fr",
+      "dates": 21,
+      "share": 0.225806451612903
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "lu",
+      "dates": 21,
+      "share": 0.225806451612903
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "nl",
+      "dates": 5,
+      "share": 0.053763440860215
+    },
+    {
+      "track": "NINAO · GIMS",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.010752688172043
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "cc": "ng",
+      "dates": 6,
+      "share": 1.0
+    },
+    {
+      "track": "No Spoil My Steeze · BNXN",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "Online · BNXN",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "cc": "ng",
+      "dates": 4,
+      "share": 1.0
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "cc": "be",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "cc": "ch",
+      "dates": 11,
+      "share": 0.186440677966102
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "cc": "fr",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "cc": "lu",
+      "dates": 16,
+      "share": 0.271186440677966
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "at",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "au",
+      "dates": 4,
+      "share": 0.08
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "be",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "ca",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "ch",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "de",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "dk",
+      "dates": 3,
+      "share": 0.06
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "gb",
+      "dates": 6,
+      "share": 0.12
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "ie",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "lu",
+      "dates": 2,
+      "share": 0.04
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "ng",
+      "dates": 1,
+      "share": 0.02
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.06
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "no",
+      "dates": 1,
+      "share": 0.02
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "nz",
+      "dates": 7,
+      "share": 0.14
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "pt",
+      "dates": 1,
+      "share": 0.02
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "cc": "za",
+      "dates": 10,
+      "share": 0.2
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "SLICK · Victony",
+      "cc": "ng",
+      "dates": 2,
+      "share": 0.666666666666667
+    },
+    {
+      "track": "SLICK · Victony",
+      "cc": "nl",
+      "dates": 1,
+      "share": 0.333333333333333
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "be",
+      "dates": 31,
+      "share": 0.269565217391304
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "ch",
+      "dates": 20,
+      "share": 0.173913043478261
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "fr",
+      "dates": 31,
+      "share": 0.269565217391304
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "lu",
+      "dates": 29,
+      "share": 0.252173913043478
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "nl",
+      "dates": 3,
+      "share": 0.026086956521739
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "cc": "se",
+      "dates": 1,
+      "share": 0.008695652173913
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "at",
+      "dates": 1,
+      "share": 0.037037037037037
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "be",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "ch",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "de",
+      "dates": 2,
+      "share": 0.074074074074074
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "fr",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "cc": "lu",
+      "dates": 6,
+      "share": 0.222222222222222
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "at",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "be",
+      "dates": 12,
+      "share": 0.116504854368932
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "ch",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "de",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "es",
+      "dates": 4,
+      "share": 0.038834951456311
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "fr",
+      "dates": 16,
+      "share": 0.155339805825243
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "it",
+      "dates": 5,
+      "share": 0.048543689320388
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "lu",
+      "dates": 17,
+      "share": 0.16504854368932
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "nl",
+      "dates": 7,
+      "share": 0.067961165048544
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "pt",
+      "dates": 15,
+      "share": 0.145631067961165
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "ro",
+      "dates": 1,
+      "share": 0.009708737864078
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "cc": "se",
+      "dates": 3,
+      "share": 0.029126213592233
+    },
+    {
+      "track": "Sooner · Young Jonn",
+      "cc": "ng",
+      "dates": 4,
+      "share": 1.0
+    },
+    {
+      "track": "Ten Times · Young Jonn",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "cc": "nl",
+      "dates": 1,
+      "share": 0.1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "cc": "nz",
+      "dates": 1,
+      "share": 0.1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "cc": "za",
+      "dates": 8,
+      "share": 0.8
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Update · Burna Boy",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    },
+    {
+      "track": "Wave · Asake | Central Cee",
+      "cc": "ng",
+      "dates": 1,
+      "share": 1.0
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "cc": "ng",
+      "dates": 5,
+      "share": 1.0
+    }
+  ],
+  "monthly": [
+    {
+      "track": "AMA · Seyi Vibez",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "AMA · Seyi Vibez",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "AMA · Seyi Vibez",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "AMA · Seyi Vibez",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "Active · Asake | Travis Scott",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Al-Jannah · Kizz Daniel | ODUMODUBLVCK | Bella Shmurda",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "All The Love · Ayra Starr",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Awuke · Davido | YG Marley",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "BADMAN GANGSTA · Asake | Tiakola",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Be There Still · Davido",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Big 7 · Burna Boy",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "CHANEL · Tyla",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "month": "2024-02",
+      "dates": 1
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Commas · Ayra Starr",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Dangbana Riddim · Bella Shmurda | FOLA",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Dey Play · Burna Boy",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "Double · Kizz Daniel",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Egwu · Chike | Mohbad",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Elumelu · Young Jonn",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Everything · Victony",
+      "month": "2024-02",
+      "dates": 1
+    },
+    {
+      "track": "Everything · Victony",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Everything · Victony",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Everything · Victony",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Everything · Victony",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Formation · Adekunle Gold | Olamide",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "HAPPY SONG · Seyi Vibez",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "HOLY GHOST · OMAH LAY",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "HOW ARE YOU · Seyi Vibez",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Hypé · Aya Nakamura",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "IKEBE 3000 · Blaqbonez | Asake",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "IS IT · Tyla",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "IS IT · Tyla",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "IS IT · Tyla",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "IS IT · Tyla",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "If You Like · BNXN",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-01",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Jogodo · Wizkid | Asake",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "Jump · Tyla | Gunna | Skillibeng",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "KELEBU · Rema",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "KELEBU · Rema",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "KELEBU · Rema",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "KELEBU · Rema",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "KELEBU · Rema",
+      "month": "2026-01",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Kakalika · DopeNation",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "LOCO · GIMS | Lossa",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Laho · Shallipopi",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Love Me JeJe · Tems",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "Many People · Adekunle Gold",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "Marhaba · Kizz Daniel",
+      "month": "2025-01",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Me & U · Tems",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Muhammad Ali (Can't Relate) · Ruger",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "NINAO · GIMS",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "Na So · Shallipopi",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "No Spoil My Steeze · BNXN",
+      "month": "2025-01",
+      "dates": 1
+    },
+    {
+      "track": "Online · BNXN",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "month": "2025-01",
+      "dates": 1
+    },
+    {
+      "track": "Order · Shallipopi | Olamide",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "PARISIENNE · GIMS | La Mano 1.9",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "PUSH 2 START · Tyla",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Pressure · Seyi Vibez",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Rhythm & Blues · Ayra Starr",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "SHAOLIN · Seyi Vibez",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "SLICK · Victony",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "SLICK · Victony",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-07",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-09",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-10",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-11",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-04",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "SPIDER · GIMS | DYSTINCT",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-05",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-06",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-07",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-08",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-09",
+      "dates": 1
+    },
+    {
+      "track": "Sexy Nana · Aya Nakamura | La Rvfleuze",
+      "month": "2026-10",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-08",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "Seya · GIMS | Morad | SativaMusic",
+      "month": "2025-08",
+      "dates": 1
+    },
+    {
+      "track": "Sooner · Young Jonn",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "Sooner · Young Jonn",
+      "month": "2025-01",
+      "dates": 2
+    },
+    {
+      "track": "Sooner · Young Jonn",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "Ten Times · Young Jonn",
+      "month": "2025-01",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-05",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-06",
+      "dates": 1
+    },
+    {
+      "track": "Truth or Dare · Tyla",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "month": "2024-01",
+      "dates": 1
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "month": "2024-02",
+      "dates": 2
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "month": "2024-03",
+      "dates": 1
+    },
+    {
+      "track": "Twe Twe · Kizz Daniel",
+      "month": "2024-04",
+      "dates": 1
+    },
+    {
+      "track": "Update · Burna Boy",
+      "month": "2025-02",
+      "dates": 1
+    },
+    {
+      "track": "Update · Burna Boy",
+      "month": "2025-03",
+      "dates": 1
+    },
+    {
+      "track": "Update · Burna Boy",
+      "month": "2025-04",
+      "dates": 1
+    },
+    {
+      "track": "Update · Burna Boy",
+      "month": "2025-05",
+      "dates": 1
+    },
+    {
+      "track": "Update · Burna Boy",
+      "month": "2025-06",
+      "dates": 1
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "month": "2025-12",
+      "dates": 1
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "month": "2026-01",
+      "dates": 2
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "month": "2026-02",
+      "dates": 1
+    },
+    {
+      "track": "WAIST · OMAH LAY",
+      "month": "2026-03",
+      "dates": 1
+    },
+    {
+      "track": "Wave · Asake | Central Cee",
+      "month": "2024-07",
+      "dates": 1
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "month": "2024-09",
+      "dates": 1
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "month": "2024-10",
+      "dates": 1
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "month": "2024-11",
+      "dates": 1
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "month": "2024-12",
+      "dates": 1
+    },
+    {
+      "track": "everyday · Fireboy DML",
+      "month": "2025-01",
+      "dates": 1
+    }
+  ],
+  "outcomes": [
+    {
+      "Outcome": "Improved later",
+      "Pairs": 72,
+      "Share": 0.541353383458647
+    },
+    {
+      "Outcome": "First rank stayed best",
+      "Pairs": 61,
+      "Share": 0.458646616541353
+    }
+  ]
+}

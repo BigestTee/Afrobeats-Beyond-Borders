@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Selena Gomez",
+    "folder": "editorial",
+    "image": "selena-gomez.png",
+    "alt": "Selena Gomez speaking at the American Music Awards",
+    "photo_author": "Cosmopolitan UK",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:191125_Selena_Gomez_at_the_2019_American_Music_Awards_%28cropped%29.png",
+    "photo_license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "name": "Justin Bieber",
+    "folder": "editorial",
+    "image": "justin-bieber-2015.jpg",
+    "alt": "Justin Bieber holding a microphone at the Allstate Arena in 2015",
+    "photo_author": "Lou Stejskal",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Justin_Bieber_in_2015.jpg",
+    "photo_license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "name": "Musa Keys",
+    "folder": "editorial",
+    "image": "musa-keys.png",
+    "alt": "Musa Keys during an interview",
+    "photo_author": "Spm Buzz",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Musa_Keys_(2024).png",
+    "photo_license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+    "name": "Ed Sheeran",
+    "folder": "editorial",
+    "image": "ed-sheeran.jpg",
+    "alt": "Ed Sheeran performing in Minneapolis",
+    "photo_author": "Erin McCormack",
+    "photo_source": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2018_US_Bank_Stadium_Minneapolis.jpg",
+    "photo_license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "name": "Studio collaboration",
+    "folder": "editorial",
+    "image": "studio-collaboration.jpg",
+    "alt": "A singer and sound engineer working together in a recording studio",
+    "photo_author": "Anna Pou",
+    "photo_source": "https://www.pexels.com/photo/two-men-in-a-recording-studio-with-sound-equipment-8132970/",
+    "photo_license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/"
+  },
+  {
+    "name": "Studio vocal session",
+    "folder": "editorial",
+    "image": "studio-vocal.jpg",
+    "alt": "A vocalist recording in front of a microphone pop filter",
+    "photo_author": "Los Muertos Crew",
+    "photo_source": "https://www.pexels.com/photo/a-woman-singing-in-front-of-the-pop-filter-7586647/",
+    "photo_license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/"
+  }
+]

@@ -33,6 +33,21 @@ class SubmissionTest(unittest.TestCase):
         self.assertAlmostEqual(tracks.dates.rank().corr(tracks.countries.rank()), .64134, places=5)
         self.assertTrue(result["monthly"].groupby("track").dates.sum().eq(tracks.dates).all())
 
+    def test_references_are_editorial_and_collapsed(self):
+        app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=45).run()
+        app.segmented_control(key="page").set_value("References").run()
+        self.assertFalse(app.exception)
+        self.assertEqual([panel.label for panel in app.expander], [
+            "Data Sources & Selection", "Data Availability", "Research Methodology",
+            "Research Limitations", "Editorial Sources & Image Credits",
+        ])
+        self.assertTrue(all(not panel.proto.expanded for panel in app.expander))
+        copy = "\n".join(block.value for block in app.markdown)
+        self.assertIn("Güncel Gürsel Artıktay", copy)
+        self.assertIn("| Method | Purpose |", copy)
+        for internal in (".csv", "week_end", "Raw - Balanced Date Observ", "python -m", "How to Reproduce This Study"):
+            self.assertNotIn(internal, copy)
+
     def test_pages_and_interactions(self):
         app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=45).run()
         self.assertFalse(app.exception)

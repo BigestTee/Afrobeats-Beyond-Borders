@@ -130,7 +130,6 @@ def history():
     portraits = {p["name"]: p for p in portrait_credits()}
     page_title("History", "BEFORE THE WORLD<br>WAS LISTENING")
     st.write("Afrobeat is the singular style associated with Fela Kuti and Tony Allen, shaped by highlife, jazz and layered rhythms. Afrobeats is a broader term for contemporary West African and diaspora pop, with influences that include hip-hop, R&B and dancehall. [Recording Academy](https://www.grammy.com/news/afrobeats-evolution-wizkid-rema-wande-coal-olamide-asake/)")
-    st.caption("This historical selection reflects cultural contributions. The chart study uses a separate validated song sample.")
     for era, title, profiles in CHAPTERS:
         st.divider()
         st.caption(era)
@@ -177,7 +176,7 @@ def chart(fig, key, height=360, *, alt):
     st.plotly_chart(fig, key=key, config={"displayModeBar": False}, alt=alt)
 
 
-def section(number, question, method, finding, implication, source):
+def section(number, question, method, finding, implication):
     st.divider()
     st.markdown(f'<div class="section-number">{number:02}</div>', unsafe_allow_html=True)
     st.header(question)
@@ -190,7 +189,6 @@ def section(number, question, method, finding, implication, source):
         st.write(finding)
         st.markdown("**What this suggests**")
         st.write(implication)
-        st.caption(source)
     return plot
 
 
@@ -213,13 +211,12 @@ def analysis(result):
     sample_dates = result["coverage"]["eligible_dates"]
     st.write(f"The study follows matched songs across {sample_dates} comparable Spotify snapshots. Each includes the same country charts. Global appears separately in References.")
     artists, tracks = result["artists"], result["tracks"]
-    source = "Source · Validated workbook panel and complete-chart dates checked against the Spotify export."
     leaders = artists.nlargest(12, "dates").reset_index()
     leader = leaders.iloc[0]
     with section(1, "Which artists return most often?",
                  "Each bar counts distinct dates with at least one country appearance. Multiple songs or countries on the same date count once for an artist.",
                  f"{leader.artist} appeared on {leader.dates} of {sample_dates} sampled dates ({leader.share:.0%}). The snapshots are unevenly spaced, so these appearances do not establish {sample_dates} consecutive weeks.",
-                 "Track repeat visibility across scheduled checkpoints before committing to a longer campaign.", source):
+                 "Track repeat visibility across scheduled checkpoints before committing to a longer campaign."):
         data = leaders.rename(columns={"artist": "Artist", "dates": "Observed dates", "share": "Share of eligible dates"})
         fig = horizontal_bars(data, "Observed dates", "Artist")
         fig.update_traces(customdata=data[["Share of eligible dates"]], hovertemplate="%{y}<br>%{x} sampled dates<br>%{customdata[0]:.1%} of eligible dates<extra></extra>")
@@ -248,7 +245,7 @@ def analysis(result):
         implication = "Nigeria is a fixed comparison market. The analysis did not independently code artist nationalities or home markets."
     with section(2, "Do collaborations help songs reach more markets?",
                  f"The chart compares the middle value in each group. Spotify metadata verified artist credits for all {result['coverage']['verified_ids']} matched IDs. A band billed under one name counts as one artist credit.",
-                 finding, implication, source):
+                 finding, implication):
         st.radio("Compare by", list(measures), horizontal=True, key="credit-measure")
         if medians.Median.eq(0).all():
             st.table(medians, hide_index=True)
@@ -275,7 +272,7 @@ def analysis(result):
     with section(3, "How long does a song remain visible?",
                  "Each bar counts the sampled dates with a country chart appearance in that month. The timeline groups appearances by month and omits rank-by-date records.",
                  f"{track} appeared on {quantified(summary.dates, 'sampled date')}. First observed month: {summary['first']:%B %Y}. Last observed month: {summary['last']:%B %Y}.",
-                 interpretation, source):
+                 interpretation):
         st.selectbox("Song credit for the lifecycle", track_options, key="lifecycle-song")
         monthly = result["monthly"]
         points = monthly.loc[monthly.track.eq(track), ["month", "dates"]].copy()
@@ -297,7 +294,7 @@ def analysis(result):
     with section(4, "How widely do songs travel?",
                  "Count the distinct country charts on which each song appeared, then tally songs in four reach groups. The Global chart is separate.",
                  f"{concentrated} of {len(tracks)} songs appeared in just one observed country.",
-                 "Keep momentum in the country you can verify while looking for separate evidence of listeners in a new market.", source):
+                 "Keep momentum in the country you can verify while looking for separate evidence of listeners in a new market."):
         chart(horizontal_bars(bands, "Songs", "Country reach", labels=[f"{n} ({share:.1%})" for n, share in zip(bands.Songs, bands.Share)]), "concentration",
               alt=f"{concentrated} of {len(tracks)} songs were observed in only one country.")
         values_table(bands.assign(Share=bands.Share.map("{:.1%}".format)))
@@ -306,7 +303,7 @@ def analysis(result):
     with section(5, "Do recurring songs reach more countries?",
                  "Group songs by how often they appeared and compare average country reach. The chart shows how many songs contribute to each average.",
                  f"Songs with more sampled appearances tended to reach more countries. Spearman’s correlation was {rho:.2f} across {len(tracks)} songs.",
-                 "Check both recurrence and reach when planning promotion. More sampled dates also give a song more chances to appear in additional countries.", source):
+                 "Check both recurrence and reach when planning promotion. More sampled dates also give a song more chances to appear in additional countries."):
         recurrence = recurrence_groups(tracks)
         fig = horizontal_bars(recurrence, "Average countries", "Observed dates",
                               labels=[f"{avg:.1f} · {n} songs" for avg, n in zip(recurrence["Average countries"], recurrence.Songs)], hover=["Songs"])
@@ -320,7 +317,7 @@ def analysis(result):
     with section(6, "Can songs improve after their first observed appearance?",
                  "A song–country pair is one song’s observed performance in one country. Compare its first and strongest sampled ranks for pairs with at least two sampled dates.",
                  f"{improved} of {pair_count} pairs ({outcomes.Share.iloc[0]:.1%}) reached a stronger rank later. The first observed rank was already the observed best in the other {outcomes.Pairs.iloc[1]} pairs.",
-                 "Review results again after the first observed appearance. Improvement between sampled dates does not establish a steady climb.", source):
+                 "Review results again after the first observed appearance. Improvement between sampled dates does not establish a steady climb."):
         fig = horizontal_bars(outcomes, "Pairs", "Outcome", labels=[
             f"{count} ({share:.1%})" for count, share in zip(outcomes.Pairs, outcomes.Share)
         ])
@@ -379,7 +376,6 @@ def explorer(result):
         st.caption(f"First observed month · {summary['first']:%b %Y} · Last observed month · {summary['last']:%b %Y}")
         with st.expander("Technical details · country concentration"):
             st.write(f"Country concentration (HHI) is {summary.hhi:.2f}. It sums the squared shares of observed country–date appearances. A score of 1 means all appearances were in one country. Lower scores indicate a more spread-out footprint.")
-    st.caption("Source · Validated balanced country panel. Chart dates are sampled and may be unevenly spaced. An absence from the sample does not establish an absence of listeners.")
 
 
 
@@ -392,7 +388,7 @@ def collaboration_cases(media):
     portraits = {p["name"]: p for p in portrait_credits() + media}
     st.divider()
     st.header("Beyond Borders: The Power of Strategic Collaboration", anchor="cross-border-collaborations")
-    st.write("These industry examples use external chart and award sources. Their outcomes are separate from the study’s statistical results and cannot isolate how much the collaboration contributed.")
+    st.write("These four case studies draw on chart and award sources outside the analytical sample.")
     st.write("A smaller artist with a complementary audience in another country can be a good fit. For example, an emerging Nigerian artist might explore working with an artist in Kenya, Ghana, Tanzania or South Africa whose sound and listeners complement their own. Agree on who you want to reach, what each partner will contribute and how you’ll check whether the collaboration found new listeners.")
     for case in CASE_STUDIES:
         st.subheader(case["song"])
@@ -471,7 +467,6 @@ def solutions(result):
             st.markdown(f"**Evidence** · {evidence}")
             st.markdown(f"**Interpretation** · {interpretation}")
             st.markdown(f"**Proposed action** · {action}")
-    st.caption("The chart data contain no campaign exposure, conversion or revenue measures.")
     collaboration_cases(list(photos.values()))
 
 
@@ -490,21 +485,66 @@ def references(result):
                 (c["catalogue"], "song credits"), (c["catalogue_ids"], "matched Spotify IDs"),
                 (c["eligible_dates"], "comparable sampled dates"), (c["raw_panel_rows"] - c["duplicate_panel_rows"], "validated observations"),
                 (c["country_observations"], "country observations"), (c["global_observations"], "separate Global observations")])
-    st.write("The study measures sampled chart visibility. These figures cannot establish total listeners, revenue, guaranteed market demand or promotional effectiveness.")
-    methodology = (ROOT / "METHODOLOGY.md").read_text(encoding="utf-8").split("<!-- site -->", 1)[-1]
-    for section_text in methodology.strip().split("\n## "):
-        heading, body = section_text.removeprefix("## ").split("\n", 1)
-        with st.expander(heading, expanded=heading == "Data Sources and Song Matching"):
-            st.markdown(body)
-    with st.expander("Historical sources by profile"):
-        profiles = [profile for _, _, chapter in CHAPTERS for profile in chapter] + CONTEMPORARY
-        st.markdown("\n".join(f"- [{name}]({source})" for name, _, source in profiles))
-    with st.expander("Photograph credits and licences"):
+    st.subheader("Research objective")
+    st.write("Examine chart persistence, artist credits and country reach in a validated Afrobeats sample to inform promotional planning.")
+    st.markdown("[Detailed methodology and reproducibility notes on GitHub](https://github.com/BigestTee/Afrobeats-Beyond-Borders/blob/main/METHODOLOGY.md)")
+
+    with st.expander("Data Sources & Selection"):
+        st.markdown(
+            "**Güncel Gürsel Artıktay (2026).** *National music charts on YouTube and Spotify, "
+            "43 countries, May 2018 to October 2026: weekly chart positions, home country assignments, "
+            "validation sample and code.* Version 1.0.0, Zenodo. "
+            "[Dataset DOI](https://doi.org/10.5281/zenodo.23644526)"
+        )
+        st.markdown(
+            "The study uses the 2024–2026 [Spotify Charts](https://charts.spotify.com/) portion. "
+            "It matches a 250-track shortlist to the [Official UK Afrobeats Chart]"
+            "(https://www.officialcharts.com/charts/afrobeats-chart/) and compares dates with complete chart coverage. "
+            "UK chart inclusion is a selection criterion for this study."
+        )
+        st.markdown(
+            "IFPI’s reports provide industry context. "
+            "[2025 report](https://www.ifpi.org/ifpi-amidst-highly-competitive-market-global-recorded-music-revenues-grew-4-8-in-2024/) · "
+            "[2026 report](https://www.ifpi.org/global-music-report-2026-global-recorded-music-revenues-grow-6.4-as-record-companies-drive-innovation/)"
+        )
+
+    with st.expander("Data Availability"):
+        st.markdown(
+            "The app uses derived analytical summaries. The original deposit is available on "
+            "[Zenodo](https://doi.org/10.5281/zenodo.23644526) under "
+            "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for data and documentation and MIT for code. "
+            "The deposit identifies platform terms for redistribution of chart listings. "
+            "[Spotify Terms of Use](https://www.spotify.com/ke-en/legal/end-user-agreement/)"
+        )
+
+    with st.expander("Research Methodology"):
+        st.markdown("""
+| Method | Purpose |
+| --- | --- |
+| Artist persistence | Count sampled dates on which each artist appeared on a country chart. |
+| Artist-credit comparison | Compare median persistence and country reach for one-credit and multiple-credit songs. |
+| Song lifecycle | Show monthly counts of sampled dates with a song appearance. |
+| Country reach and HHI | Describe the number of countries reached and how concentrated chart appearances were. |
+| Recurrence and country reach | Compare country reach across recurrence groups and measure the association with Spearman’s rho. |
+| First and best observed rank | Count the eligible song–country pairs that improved after their first sampled appearance. |
+| Artist and song explorer | Show the selected artist or song’s country footprint and observed months. |
+""")
+
+    with st.expander("Research Limitations"):
+        st.write(
+            "Chart dates are unevenly sampled. Appearances cannot establish a continuous chart run, "
+            "and a missing appearance does not establish an absence of listeners. The UK-referenced shortlist, "
+            "different release ages, and uncertain recording-version matches limit generalization. "
+            "The study measures chart visibility. It cannot establish causation, audience size, revenue, or campaign effectiveness."
+        )
+
+    with st.expander("Editorial Sources & Image Credits"):
+        st.markdown(
+            "History profiles and Solutions case studies cite their sources beside the relevant text. "
+            "The case studies provide context for the research."
+        )
+        st.write("The homepage artwork is an OpenAI-generated illustration of a fictional vocalist. Studio photographs are illustrative.")
         st.markdown("\n".join(f"- {photo['name']} · {photo_credit(photo)}" for photo in portrait_credits() + editorial_media()))
-        st.write("Homepage artwork · Original OpenAI-generated illustration commissioned for this project. The vocalist is fictional.")
-    with st.expander("Cross-border collaboration sources"):
-        for case in CASE_STUDIES:
-            st.markdown(f"**{case['song']}** · " + " · ".join(f"[{label}]({url})" for label, url in case["sources"]))
 
 
 def main():

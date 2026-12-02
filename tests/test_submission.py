@@ -59,12 +59,20 @@ class SubmissionTest(unittest.TestCase):
             app.radio[0].set_value(measure).run()
             self.assertFalse(app.exception)
             self.assertEqual(len(app.get("plotly_chart")), count)
-        for title, count in (("Me & U", 23), ("Sexy Nana", 6), ("SPIDER", 31)):
+        for title, count, insight in (
+            ("Formation", 1, "Limited observed visibility"),
+            ("Me & U", 23, "Intermittent observed visibility. Appearances were recorded in 21 of the 34 months"),
+            ("Sexy Nana", 6, "Sustained recurring visibility in the sample. Appearances were recorded in 6 of the 6 months"),
+            ("SPIDER", 31, "Sustained recurring visibility in the sample. Appearances were recorded in 29 of the 29 months"),
+        ):
             widget = app.selectbox(key="lifecycle-song")
             song = next(option for option in widget.options if option.startswith(title))
             widget.select(song).run()
             self.assertFalse(app.exception)
-            self.assertTrue(any(song in m.value and f"{count} sampled dates" in m.value for m in app.markdown))
+            dates = f"{count} sampled date" + ("s" if count != 1 else "")
+            self.assertTrue(any(song in m.value and dates in m.value for m in app.markdown))
+            self.assertTrue(any(insight in m.value for m in app.markdown))
+            self.assertEqual(sum("do not establish continuous chart presence" in c.value for c in app.caption), 1)
         app.selectbox(key="explorer-Artist").select("Blaqbonez").run()
         self.assertEqual([m.value for m in app.metric], ["1", "1", "1"])
         app.radio[1].set_value("Song credit").run()

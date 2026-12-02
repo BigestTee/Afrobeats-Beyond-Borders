@@ -187,7 +187,7 @@ def section(number, question, method, finding, implication):
         st.write(method)
         st.markdown("**Finding**")
         st.write(finding)
-        st.markdown("**What this suggests**")
+        st.markdown("**Research Insight**")
         st.write(implication)
     return plot
 
@@ -206,6 +206,23 @@ def horizontal_bars(data, x, y, color=COLORS[0], labels=None, hover=()):
     return fig
 
 
+def lifecycle_insight(monthly_dates):
+    """Describe recurrence within the inclusive first-to-last observed month span."""
+    active_months = int(monthly_dates.gt(0).sum())
+    span = len(monthly_dates)
+    if active_months == 1:
+        dates = int(monthly_dates.sum())
+        return f"Limited observed visibility. The song appeared on {quantified(dates, 'sampled date')} in a single month."
+
+    coverage = f"Appearances were recorded in {active_months} of the {span} months from first to last observation."
+    peak = f"In its busiest month, the song appeared on {quantified(int(monthly_dates.max()), 'sampled date')}."
+    if active_months >= 3 and active_months * 3 >= span * 2:
+        return f"Sustained recurring visibility in the sample. {coverage} {peak}"
+    if active_months < span:
+        return f"Intermittent observed visibility. {coverage} {peak}"
+    return f"Limited observed span. The song recorded appearances in two adjacent months. {peak}"
+
+
 def analysis(result):
     page_title("Analysis", "HOW CHART<br>VISIBILITY LASTS")
     sample_dates = result["coverage"]["eligible_dates"]
@@ -216,7 +233,7 @@ def analysis(result):
     with section(1, "Which artists return most often?",
                  "Each bar counts distinct dates with at least one country appearance. Multiple songs or countries on the same date count once for an artist.",
                  f"{leader.artist} appeared on {leader.dates} of {sample_dates} sampled dates ({leader.share:.0%}). The snapshots are unevenly spaced, so these appearances do not establish {sample_dates} consecutive weeks.",
-                 "Track repeat visibility across scheduled checkpoints before committing to a longer campaign."):
+                 f"Among the {len(leaders)} artists shown, the observed totals range from {leaders.dates.min()} to {leader.dates} dates, showing variation even within the most frequently observed group."):
         data = leaders.rename(columns={"artist": "Artist", "dates": "Observed dates", "share": "Share of eligible dates"})
         fig = horizontal_bars(data, "Observed dates", "Artist")
         fig.update_traces(customdata=data[["Share of eligible dates"]], hovertemplate="%{y}<br>%{x} sampled dates<br>%{customdata[0]:.1%} of eligible dates<extra></extra>")
@@ -236,10 +253,10 @@ def analysis(result):
     single, multiple = medians.Median
     if field == "dates":
         finding = f"Songs with one artist credit had a median of {single:g} sampled dates. Songs with multiple artist credits had a median of {multiple:g}."
-        implication = "The multiple-credit group appeared slightly more often in this sample. Release timing and popularity could also affect the result."
+        implication = "The typical song in the multiple-credit group appeared on one more sampled date. Release timing and catalogue differences could also contribute to the gap."
     elif field == "countries":
         finding = f"Both billing groups reached the same median of {single:g} country."
-        implication = "Choose collaborators for audience and creative fit. The medians show no difference in country reach."
+        implication = "The typical song in either group charted in one country. Equal medians can still leave differences in reach between individual songs."
     else:
         finding = f"Both billing groups had a median of {single:g} countries outside Nigeria. Individual songs could still reach other markets."
         implication = "Nigeria is a fixed comparison market. The analysis did not independently code artist nationalities or home markets."
@@ -264,27 +281,23 @@ def analysis(result):
     track_options = tracks.sort_values("dates", ascending=False).index
     track = st.session_state.get("lifecycle-song", track_options[0])
     summary = tracks.loc[track]
-    interpretation = (
-        "One sampled appearance gives too little evidence to assess repeat visibility."
-        if summary.dates == 1 else
-        f"Use the {summary.dates} recorded appearances as checkpoints. Chart status between those dates is unknown."
-    )
+    monthly = result["monthly"]
+    points = monthly.loc[monthly.track.eq(track), ["month", "dates"]].copy()
+    points["month"] = pd.to_datetime(points.month, format="%Y-%m")
+    points = points.set_index("month").reindex(
+        pd.date_range(points.month.min(), points.month.max(), freq="MS", name="month"),
+        fill_value=0,
+    ).reset_index()
     with section(3, "How long does a song remain visible?",
-                 "Each bar counts the sampled dates with a country chart appearance in that month. The timeline groups appearances by month and omits rank-by-date records.",
+                 "Each bar represents the number of sampled dates on which the selected song appeared on a country chart during that month.",
                  f"{track} appeared on {quantified(summary.dates, 'sampled date')}. First observed month: {summary['first']:%B %Y}. Last observed month: {summary['last']:%B %Y}.",
-                 interpretation):
+                 lifecycle_insight(points.dates)):
         st.selectbox("Song credit for the lifecycle", track_options, key="lifecycle-song")
-        monthly = result["monthly"]
-        points = monthly.loc[monthly.track.eq(track), ["month", "dates"]].copy()
-        points["month"] = pd.to_datetime(points.month, format="%Y-%m")
-        points = points.set_index("month").reindex(
-            pd.date_range(points.month.min(), points.month.max(), freq="MS", name="month"),
-            fill_value=0,
-        ).reset_index()
         fig = px.bar(points, x="month", y="dates", color_discrete_sequence=COLORS,
                      labels={"month": "Month", "dates": "Sampled dates with appearances"})
         fig.update_yaxes(dtick=1)
         chart(fig, "lifecycle", alt=f"Monthly counts of sampled chart appearances for {track}.")
+        st.caption("Chart dates are unevenly sampled. Months without recorded appearances may lack observations, and recurring appearances do not establish continuous chart presence.")
         values_table(points.assign(month=points.month.dt.strftime("%b %Y")).rename(columns={
             "month": "Month", "dates": "Sampled dates with appearances"}))
 
@@ -294,7 +307,7 @@ def analysis(result):
     with section(4, "How widely do songs travel?",
                  "Count the distinct country charts on which each song appeared, then tally songs in four reach groups. The Global chart is separate.",
                  f"{concentrated} of {len(tracks)} songs appeared in just one observed country.",
-                 "Keep momentum in the country you can verify while looking for separate evidence of listeners in a new market."):
+                 "Single-country visibility was the most common pattern. The songs reaching four or more countries show that a broader footprint was also present in the sample."):
         chart(horizontal_bars(bands, "Songs", "Country reach", labels=[f"{n} ({share:.1%})" for n, share in zip(bands.Songs, bands.Share)]), "concentration",
               alt=f"{concentrated} of {len(tracks)} songs were observed in only one country.")
         values_table(bands.assign(Share=bands.Share.map("{:.1%}".format)))
@@ -303,7 +316,7 @@ def analysis(result):
     with section(5, "Do recurring songs reach more countries?",
                  "Group songs by how often they appeared and compare average country reach. The chart shows how many songs contribute to each average.",
                  f"Songs with more sampled appearances tended to reach more countries. Spearman’s correlation was {rho:.2f} across {len(tracks)} songs.",
-                 "Check both recurrence and reach when planning promotion. More sampled dates also give a song more chances to appear in additional countries."):
+                 "More sampled appearances give a song more opportunities to register in additional countries. The association alone cannot establish whether recurrence drives reach."):
         recurrence = recurrence_groups(tracks)
         fig = horizontal_bars(recurrence, "Average countries", "Observed dates",
                               labels=[f"{avg:.1f} · {n} songs" for avg, n in zip(recurrence["Average countries"], recurrence.Songs)], hover=["Songs"])
@@ -317,7 +330,7 @@ def analysis(result):
     with section(6, "Can songs improve after their first observed appearance?",
                  "A song–country pair is one song’s observed performance in one country. Compare its first and strongest sampled ranks for pairs with at least two sampled dates.",
                  f"{improved} of {pair_count} pairs ({outcomes.Share.iloc[0]:.1%}) reached a stronger rank later. The first observed rank was already the observed best in the other {outcomes.Pairs.iloc[1]} pairs.",
-                 "Review results again after the first observed appearance. Improvement between sampled dates does not establish a steady climb."):
+                 "A first sampled rank can understate a song’s eventual observed peak. A better later rank identifies a change across snapshots, with intervening movement unknown."):
         fig = horizontal_bars(outcomes, "Pairs", "Outcome", labels=[
             f"{count} ({share:.1%})" for count, share in zip(outcomes.Pairs, outcomes.Share)
         ])

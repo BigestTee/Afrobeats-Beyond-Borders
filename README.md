@@ -4,7 +4,7 @@ An interactive data analytics capstone that examines how Afrobeats songs and art
 
 **Author:** Christiana Thomas Elumelu · [GitHub profile](https://github.com/BigestTee)
 
-[Project repository](https://github.com/BigestTee/Afrobeats-Beyond-Borders)
+[Live Streamlit app](https://afrobeats-beyond-borders-cjeev6enyevceat5paddwy.streamlit.app/) · [Project repository](https://github.com/BigestTee/Afrobeats-Beyond-Borders)
 
 ## Research objectives and business questions
 

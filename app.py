@@ -53,6 +53,13 @@ STYLE = """
 .page-label {color:#79dddd; text-transform:uppercase; letter-spacing:.15em; font-size:.8rem;
   font-weight:700; margin-bottom:1rem;}
 .section-number {color:#c3a2ff; font: clamp(3rem,7vw,6rem)/1 Georgia,serif; margin-bottom:.4rem;}
+[id^="analysis-section-"] {scroll-margin-top:calc(clamp(3rem,7vw,6rem) + 6rem);}
+.comparison-figure {display:flex; flex-wrap:wrap; gap:.75rem 1.5rem;}
+.comparison-figure p {margin:0;}
+.comparison-figure strong {display:block; font:700 clamp(2rem,4vw,3.6rem)/1.1 Georgia,serif;}
+.st-key-kpi-observed-dates [data-testid="stMetricValue"] {color:#60A5FA;}
+.st-key-kpi-country-reach [data-testid="stMetricValue"] {color:#2DD4BF;}
+.st-key-kpi-most-dates [data-testid="stMetricValue"] {color:#FBBF24;}
 div[data-testid="stRadio"] [role="radiogroup"] {gap:.5rem 1.2rem; flex-wrap:wrap;}
 .st-key-page button {font-weight:650; padding-inline:clamp(.45rem,1.6vw,1.2rem);}
 .st-key-explore-research button,
@@ -193,19 +200,28 @@ def chart(fig, key, height=340, *, alt, horizontal=False):
         st.plotly_chart(fig, key=key, theme=None, config={"displayModeBar": False}, alt=alt)
 
 
-def section(number, question, method, finding, implication, *, figure, accent):
+def analysis_heading(number, title):
     st.divider()
     st.markdown(f'<div class="section-number">{number:02}</div>', unsafe_allow_html=True)
-    st.header(question)
+    st.header(title, anchor=f"analysis-section-{number:02}")
+
+
+def section(number, question, method, finding, implication, *, figure, accent=WHITE):
+    analysis_heading(number, question)
     left, right = st.columns([1.7, 1] if number % 2 else [1, 1.7], gap="medium")
     plot, copy = (left, right) if number % 2 else (right, left)
     with copy:
         st.markdown(":violet[**Finding**]")
-        st.markdown(
-            f'<p style="font:700 clamp(2rem,4vw,3.6rem)/1.05 Georgia,serif;'
-            f'color:{accent};margin:0">{figure}</p>',
-            unsafe_allow_html=True,
-        )
+        if isinstance(figure, str):
+            st.markdown(
+                f'<p style="font:700 clamp(2rem,4vw,3.6rem)/1.05 Georgia,serif;'
+                f'color:{accent};margin:0">{figure}</p>',
+                unsafe_allow_html=True,
+            )
+        else:
+            values = "".join(f'<p><strong style="color:{color}">{value:g}</strong>{label}</p>'
+                             for label, value, color in figure)
+            st.markdown(f'<div class="comparison-figure">{values}</div>', unsafe_allow_html=True)
         st.write(finding)
         st.markdown(":blue[**How it was measured**]")
         st.write(method)
@@ -238,7 +254,7 @@ def lifecycle_insight(monthly_dates):
         return f"Limited observed visibility. The song appeared on {quantified(dates, 'sampled date')} in a single month."
 
     coverage = f"Appearances were recorded in {active_months} of the {span} months from first to last observation."
-    peak = f"In its busiest month, the song appeared on {quantified(int(monthly_dates.max()), 'sampled date')}."
+    peak = f"The highest observed monthly appearance count was {quantified(int(monthly_dates.max()), 'sampled date')}."
     if active_months >= 3 and active_months * 3 >= span * 2:
         return f"Sustained recurring visibility in the sample. {coverage} {peak}"
     if active_months < span:
@@ -288,18 +304,21 @@ def analysis(result):
     else:
         finding = f"Both billing groups had a median of {single:g} countries outside Nigeria. Individual songs could still reach other markets."
         implication = "Nigeria is a fixed comparison market. The analysis did not independently code artist nationalities or home markets."
+    credit_colors = {"One artist credit": LAVENDER, "Multiple artist credits": TEAL}
+    comparison = [("Single-credit songs", single, LAVENDER), ("Multiple-credit songs", multiple, TEAL)]
+    formatted_medians = medians.style.format({"Median": "{:g}"}).map(
+        lambda name: f"color: {credit_colors[name]}", subset=["Billing"]
+    )
     with section(2, "Do collaborations help songs reach more markets?",
                  f"The chart compares the middle value in each group. Spotify metadata verified artist credits for all {result['coverage']['verified_ids']} matched IDs. A band billed under one name counts as one artist credit.",
-                 finding, implication, figure=f"{single:g} / {multiple:g}", accent=WHITE):
+                 finding, implication, figure=comparison):
         st.radio("Compare by", list(measures), horizontal=True, key="credit-measure")
-        credit_colors = {"One artist credit": LAVENDER, "Multiple artist credits": TEAL}
         if medians.Median.eq(0).all():
-            styled = medians.style.map(lambda name: f"color: {credit_colors[name]}", subset=["Billing"])
-            st.table(styled, hide_index=True, alt="Both billing groups have a median of zero countries outside Nigeria")
+            st.table(formatted_medians, hide_index=True, alt="Both billing groups have a median of zero countries outside Nigeria")
             st.caption("The median is zero for both groups.")
         else:
-            fig = px.bar(medians, x="Billing", y="Median", text="Median", hover_data=["Songs"])
-            fig.update_traces(marker_color=medians.Billing.map(credit_colors), textposition="outside",
+            fig = px.bar(medians, x="Billing", y="Median", hover_data=["Songs"])
+            fig.update_traces(marker_color=medians.Billing.map(credit_colors), textposition="outside", text=medians.Median.map("{:g}".format),
                               cliponaxis=False, width=.52)
             fig.update_xaxes(title=None, tickmode="array", tickvals=medians.Billing,
                             ticktext=[f"{name.split(' artist')[0]} credit<br>{n} songs" for name, n in zip(medians.Billing, medians.Songs)])
@@ -307,7 +326,7 @@ def analysis(result):
             fig.update_yaxes(title="Median", range=[0, max(1.5, largest_median * 1.25)],
                              tick0=0, dtick=2 if largest_median > 4 else 1, tickformat="d")
             chart(fig, "credits", alt=f"Median {measure.lower()} by billing group. One credit: {single:g}. Multiple credits: {multiple:g}.")
-            values_table(medians)
+            values_table(formatted_medians)
 
     track_options = tracks.sort_values("dates", ascending=False).index
     track = st.session_state.get("lifecycle-song", track_options[0])
@@ -390,9 +409,7 @@ def analysis(result):
         chart(fig, "entry", 235, horizontal=True, alt="Of 133 eligible song–country pairs, 72 improved and 61 had already reached their best observed rank.")
         values_table(outcomes.assign(Share=outcomes.Share.map("{:.1%}".format)))
 
-    st.divider()
-    st.markdown('<div class="section-number">07</div>', unsafe_allow_html=True)
-    st.header("Artist and Song Opportunity Explorer")
+    analysis_heading(7, "Artist and Song Opportunity Explorer")
     explorer(result)
 
 
@@ -415,10 +432,14 @@ def explorer(result):
     markets["Country"] = markets.cc.map(COUNTRY_LABELS).fillna(markets.cc.str.upper())
     top = markets.iloc[0]
     st.subheader(selected)
-    for column, label, value in zip(st.columns(3), (
-        "Observed chart dates", "Country charts reached", "Most dates in one country",
-    ), (int(summary.dates), int(summary.countries), int(top.dates))):
-        column.metric(label, value, border=True)
+    metrics = (
+        ("kpi-observed-dates", "Observed chart dates", int(summary.dates)),
+        ("kpi-country-reach", "Country charts reached", int(summary.countries)),
+        ("kpi-most-dates", "Most dates in one country", int(top.dates)),
+    )
+    for column, (key, label, value) in zip(st.columns(3), metrics):
+        with column.container(key=key):
+            st.metric(label, value, border=True)
     left, right = st.columns([1.7, 1], gap="medium")
     with left:
         display = markets.rename(columns={"dates": "Observed dates", "share": "Footprint share"})

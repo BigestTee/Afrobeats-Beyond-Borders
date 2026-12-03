@@ -53,7 +53,7 @@ STYLE = """
 .page-label {color:#79dddd; text-transform:uppercase; letter-spacing:.15em; font-size:.8rem;
   font-weight:700; margin-bottom:1rem;}
 .section-number {color:#c3a2ff; font: clamp(3rem,7vw,6rem)/1 Georgia,serif; margin-bottom:.4rem;}
-[id^="analysis-section-"] {scroll-margin-top:calc(clamp(3rem,7vw,6rem) + 6rem);}
+[id^="analysis-section-"] {scroll-margin-top:4.5rem;}
 .comparison-figure {display:flex; flex-wrap:wrap; gap:.75rem 1.5rem;}
 .comparison-figure p {margin:0;}
 .comparison-figure strong {display:block; font:700 clamp(2rem,4vw,3.6rem)/1.1 Georgia,serif;}
@@ -202,8 +202,10 @@ def chart(fig, key, height=340, *, alt, horizontal=False):
 
 def analysis_heading(number, title):
     st.divider()
-    st.markdown(f'<div class="section-number">{number:02}</div>', unsafe_allow_html=True)
-    st.header(title, anchor=f"analysis-section-{number:02}")
+    with st.container(key=f"analysis-heading-{number:02}"):
+        st.markdown(f'<div class="section-number" id="analysis-section-{number:02}">{number:02}</div>',
+                    unsafe_allow_html=True)
+        st.header(title, anchor=False)
 
 
 def section(number, question, method, finding, implication, *, figure, accent=WHITE):

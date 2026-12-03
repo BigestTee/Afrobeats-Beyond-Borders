@@ -13,7 +13,17 @@ from src.editorial_display import reach_counts, recurrence_groups
 
 ASSETS = ROOT / "assets"
 PAGES = ["Home", "History", "Analysis", "Solutions", "References"]
-COLORS = ["#BF9CFF", "#74DEDE", "#EDC77F"]
+MIDNIGHT = "#111018"
+AMETHYST = "#1C1929"
+LAVENDER = "#B794F4"
+TEAL = "#2DD4BF"
+CORAL = "#FB7185"
+GOLD = "#FBBF24"
+BLUE = "#60A5FA"
+EMERALD = "#4ADE80"
+WHITE = "#F8FAFC"
+SECONDARY = "#CBD5E1"
+BORDER = "#322C40"
 COUNTRY_LABELS = dict(zip(
     "ar at au be br ca ch cl co cz de dk ee es fi fr gb ie is it jp kr lu mx ng nl no nz pe pl pt ro se tr ua us za".split(),
     "Argentina|Austria|Australia|Belgium|Brazil|Canada|Switzerland|Chile|Colombia|Czechia|Germany|Denmark|Estonia|Spain|Finland|France|United Kingdom|Ireland|Iceland|Italy|Japan|South Korea|Luxembourg|Mexico|Nigeria|Netherlands|Norway|New Zealand|Peru|Poland|Portugal|Romania|Sweden|Türkiye|Ukraine|United States|South Africa".split("|"),
@@ -164,44 +174,57 @@ def render_profiles(profiles, portraits):
                 st.markdown(f"[Historical source]({source})")
 
 
-def chart(fig, key, height=360, *, alt):
+def chart(fig, key, height=340, *, alt, horizontal=False):
     fig.update_layout(
-        template="plotly_dark", paper_bgcolor="#1B1822", plot_bgcolor="#1B1822",
-        font={"color": "#F7F3FA", "size": 13}, height=height,
-        margin={"l": 15, "r": 22, "t": 30, "b": 20},
-        legend={"orientation": "h", "y": 1.09, "font": {"size": 11}},
+        template="plotly_dark", paper_bgcolor=AMETHYST, plot_bgcolor=AMETHYST,
+        font={"color": WHITE, "size": 13, "family": "Arial, sans-serif"}, height=height,
+        margin={"l": 12, "r": 12, "t": 22, "b": 12},
+        showlegend=False, dragmode=False,
+        hoverlabel={"bgcolor": MIDNIGHT, "bordercolor": SECONDARY, "font_color": WHITE},
     )
-    fig.update_xaxes(gridcolor="#42394C", automargin=True)
-    fig.update_yaxes(gridcolor="#42394C", automargin=True)
-    st.plotly_chart(fig, key=key, config={"displayModeBar": False}, alt=alt)
+    for update_axis, show_grid in ((fig.update_xaxes, horizontal), (fig.update_yaxes, not horizontal)):
+        update_axis(
+            showgrid=show_grid, gridcolor=BORDER, zeroline=False, automargin=True,
+            tickfont={"color": SECONDARY, "size": 12}, title_font={"color": SECONDARY, "size": 12},
+            fixedrange=True,
+        )
+    fig.update_traces(textfont={"color": WHITE, "size": 13}, selector={"type": "bar"})
+    with st.container(border=True):
+        st.plotly_chart(fig, key=key, theme=None, config={"displayModeBar": False}, alt=alt)
 
 
-def section(number, question, method, finding, implication):
+def section(number, question, method, finding, implication, *, figure, accent):
     st.divider()
     st.markdown(f'<div class="section-number">{number:02}</div>', unsafe_allow_html=True)
     st.header(question)
-    left, right = st.columns([1.45, 1] if number % 2 else [1, 1.45], gap="large")
+    left, right = st.columns([1.7, 1] if number % 2 else [1, 1.7], gap="medium")
     plot, copy = (left, right) if number % 2 else (right, left)
     with copy:
-        st.markdown("**How it was measured**")
-        st.write(method)
-        st.markdown("**Finding**")
+        st.markdown(":violet[**Finding**]")
+        st.markdown(
+            f'<p style="font:700 clamp(2rem,4vw,3.6rem)/1.05 Georgia,serif;'
+            f'color:{accent};margin:0">{figure}</p>',
+            unsafe_allow_html=True,
+        )
         st.write(finding)
-        st.markdown("**Research Insight**")
+        st.markdown(":blue[**How it was measured**]")
+        st.write(method)
+        st.markdown(":green[**Research Insight**]")
         st.write(implication)
     return plot
 
 
 def values_table(data, label="View chart data"):
     with st.expander(label):
-        st.table(data, hide_index=True)
+        st.table(data, hide_index=True, alt="Exact values and categories for the preceding chart")
 
 
-def horizontal_bars(data, x, y, color=COLORS[0], labels=None, hover=()):
-    fig = px.bar(data, x=x, y=y, orientation="h", hover_data=list(hover), color_discrete_sequence=[color])
+def horizontal_bars(data, x, y, *, colors=LAVENDER, labels=None, hover=()):
+    fig = px.bar(data, x=x, y=y, orientation="h", hover_data=list(hover))
     maximum = max(float(data[x].max()), 1)
-    fig.update_traces(text=labels if labels is not None else data[x], textposition="outside", cliponaxis=False, width=.56)
-    fig.update_xaxes(range=[0, maximum * 1.43], tickformat="d")
+    fig.update_traces(marker_color=colors, text=labels if labels is not None else data[x],
+                      textposition="outside", cliponaxis=False, width=.62)
+    fig.update_xaxes(range=[0, maximum * 1.23], tickformat="d", nticks=5)
     fig.update_yaxes(autorange="reversed", title=None)
     return fig
 
@@ -233,11 +256,16 @@ def analysis(result):
     with section(1, "Which artists return most often?",
                  "Each bar counts distinct dates with at least one country appearance. Multiple songs or countries on the same date count once for an artist.",
                  f"{leader.artist} appeared on {leader.dates} of {sample_dates} sampled dates ({leader.share:.0%}). The snapshots are unevenly spaced, so these appearances do not establish {sample_dates} consecutive weeks.",
-                 f"Among the {len(leaders)} artists shown, the observed totals range from {leaders.dates.min()} to {leader.dates} dates, showing variation even within the most frequently observed group."):
+                 f"Among the {len(leaders)} artists shown, the observed totals range from {leaders.dates.min()} to {leader.dates} dates, showing variation even within the most frequently observed group.",
+                 figure=f"{leader.dates} / {sample_dates}", accent=GOLD):
         data = leaders.rename(columns={"artist": "Artist", "dates": "Observed dates", "share": "Share of eligible dates"})
-        fig = horizontal_bars(data, "Observed dates", "Artist")
+        colors = [GOLD] + [TEAL if share >= .75 else BLUE if share >= .5 else LAVENDER
+                           for share in data["Share of eligible dates"].iloc[1:]]
+        fig = horizontal_bars(data, "Observed dates", "Artist", colors=colors)
         fig.update_traces(customdata=data[["Share of eligible dates"]], hovertemplate="%{y}<br>%{x} sampled dates<br>%{customdata[0]:.1%} of eligible dates<extra></extra>")
-        chart(fig, "persistence", 440, alt=f"{leader.artist} leads the 12 artists shown with {leader.dates} sampled dates.")
+        chart(fig, "persistence", 445, horizontal=True,
+              alt=f"{leader.artist} leads the 12 artists shown with {leader.dates} sampled dates.")
+        st.caption("Gold marks the leader. For the other artists, teal marks at least 75% of sampled dates, blue marks 50% to under 75%, and lavender marks under 50%.")
         values_table(data[["Artist", "Observed dates", "Share of eligible dates"]].assign(
             **{"Share of eligible dates": data["Share of eligible dates"].map("{:.1%}".format)}
         ))
@@ -262,19 +290,21 @@ def analysis(result):
         implication = "Nigeria is a fixed comparison market. The analysis did not independently code artist nationalities or home markets."
     with section(2, "Do collaborations help songs reach more markets?",
                  f"The chart compares the middle value in each group. Spotify metadata verified artist credits for all {result['coverage']['verified_ids']} matched IDs. A band billed under one name counts as one artist credit.",
-                 finding, implication):
+                 finding, implication, figure=f"{single:g} / {multiple:g}", accent=TEAL):
         st.radio("Compare by", list(measures), horizontal=True, key="credit-measure")
+        credit_colors = {"One artist credit": LAVENDER, "Multiple artist credits": TEAL}
         if medians.Median.eq(0).all():
-            st.table(medians, hide_index=True)
+            styled = medians.style.map(lambda name: f"color: {credit_colors[name]}", subset=["Billing"])
+            st.table(styled, hide_index=True, alt="Both billing groups have a median of zero countries outside Nigeria")
             st.caption("The median is zero for both groups.")
         else:
             fig = px.bar(medians, x="Billing", y="Median", color="Billing", text="Median",
-                         color_discrete_map={"One artist credit": COLORS[0], "Multiple artist credits": COLORS[1]},
+                         color_discrete_map=credit_colors,
                          hover_data=["Songs"], barmode="group")
             fig.update_traces(textposition="outside", cliponaxis=False, width=.52)
             fig.update_xaxes(title=None, tickmode="array", tickvals=medians.Billing,
                             ticktext=[f"{name.split(' artist')[0]} credit<br>{n} songs" for name, n in zip(medians.Billing, medians.Songs)])
-            fig.update_yaxes(title=f"Median · {measure.lower()}", range=[0, max(1.5, medians.Median.max() * 1.25)], tick0=0, dtick=1, tickformat="d")
+            fig.update_yaxes(title="Median", range=[0, max(1.5, medians.Median.max() * 1.25)], tick0=0, dtick=1, tickformat="d")
             chart(fig, "credits", alt=f"Median {measure.lower()} by billing group. One credit: {single:g}. Multiple credits: {multiple:g}.")
             values_table(medians)
 
@@ -291,12 +321,26 @@ def analysis(result):
     with section(3, "How long does a song remain visible?",
                  "Each bar represents the number of sampled dates on which the selected song appeared on a country chart during that month.",
                  f"{track} appeared on {quantified(summary.dates, 'sampled date')}. First observed month: {summary['first']:%B %Y}. Last observed month: {summary['last']:%B %Y}.",
-                 lifecycle_insight(points.dates)):
+                 lifecycle_insight(points.dates), figure=str(summary.dates), accent=BLUE):
         st.selectbox("Song credit for the lifecycle", track_options, key="lifecycle-song")
-        fig = px.bar(points, x="month", y="dates", color_discrete_sequence=COLORS,
-                     labels={"month": "Month", "dates": "Sampled dates with appearances"})
-        fig.update_yaxes(dtick=1)
-        chart(fig, "lifecycle", alt=f"Monthly counts of sampled chart appearances for {track}.")
+        peak = points.dates.eq(points.dates.max())
+        fig = px.bar(points, x="month", y="dates",
+                     labels={"month": "Month", "dates": "Sampled dates"})
+        fig.update_traces(
+            width=20 * 86_400_000, marker_color=[GOLD if high else BLUE for high in peak],
+            marker_pattern_shape=["/" if high else "" for high in peak],
+            customdata=["Highest recorded monthly count" if high else "Monthly observed count" for high in peak],
+            hovertemplate="%{x|%B %Y}<br>%{y} sampled dates with appearances<br>%{customdata}<extra></extra>",
+        )
+        tick_months = points.month if len(points) <= 5 else points.month.iloc[
+            [round(index * (len(points) - 1) / 4) for index in range(5)]
+        ]
+        fig.update_xaxes(title=None, tickformat="%b<br>%Y", tickvals=tick_months, tickangle=0,
+                         range=[points.month.min() - pd.Timedelta(days=16), points.month.max() + pd.Timedelta(days=16)])
+        fig.update_yaxes(dtick=1, range=[0, points.dates.max() + .35])
+        fig.update_layout(hovermode="x")
+        chart(fig, "lifecycle", alt=f"{track} appeared on up to {points.dates.max()} sampled dates in a single month.")
+        st.caption("Striped gold bars mark every month tied for the highest recorded count. Sampling varies by month. These counts measure observed appearances, while rank and popularity are separate measures.")
         st.caption("Chart dates are unevenly sampled. Months without recorded appearances may lack observations, and recurring appearances do not establish continuous chart presence.")
         values_table(points.assign(month=points.month.dt.strftime("%b %Y")).rename(columns={
             "month": "Month", "dates": "Sampled dates with appearances"}))
@@ -307,8 +351,12 @@ def analysis(result):
     with section(4, "How widely do songs travel?",
                  "Count the distinct country charts on which each song appeared, then tally songs in four reach groups. The Global chart is separate.",
                  f"{concentrated} of {len(tracks)} songs appeared in just one observed country.",
-                 "Single-country visibility was the most common pattern. The songs reaching four or more countries show that a broader footprint was also present in the sample."):
-        chart(horizontal_bars(bands, "Songs", "Country reach", labels=[f"{n} ({share:.1%})" for n, share in zip(bands.Songs, bands.Share)]), "concentration",
+                 "Single-country visibility was the most common pattern. The songs reaching four or more countries show that a broader footprint was also present in the sample.",
+                 figure=f"{bands.Share.iloc[0]:.1%}", accent=LAVENDER):
+        fig = horizontal_bars(bands, "Songs", "Country reach", colors=[LAVENDER, BLUE, TEAL, GOLD],
+                              labels=[f"{n} ({share:.1%})" for n, share in zip(bands.Songs, bands.Share)])
+        fig.update_xaxes(range=[0, bands.Songs.max() * 1.9])
+        chart(fig, "concentration", 300, horizontal=True,
               alt=f"{concentrated} of {len(tracks)} songs were observed in only one country.")
         values_table(bands.assign(Share=bands.Share.map("{:.1%}".format)))
 
@@ -316,12 +364,13 @@ def analysis(result):
     with section(5, "Do recurring songs reach more countries?",
                  "Group songs by how often they appeared and compare average country reach. The chart shows how many songs contribute to each average.",
                  f"Songs with more sampled appearances tended to reach more countries. Spearman’s correlation was {rho:.2f} across {len(tracks)} songs.",
-                 "More sampled appearances give a song more opportunities to register in additional countries. The association alone cannot establish whether recurrence drives reach."):
+                 "More sampled appearances give a song more opportunities to register in additional countries. The association alone cannot establish whether recurrence drives reach.",
+                 figure=f"ρ = {rho:.2f}", accent=CORAL):
         recurrence = recurrence_groups(tracks)
-        fig = horizontal_bars(recurrence, "Average countries", "Observed dates",
+        fig = horizontal_bars(recurrence, "Average countries", "Observed dates", colors=[LAVENDER, BLUE, TEAL, CORAL],
                               labels=[f"{avg:.1f} · {n} songs" for avg, n in zip(recurrence["Average countries"], recurrence.Songs)], hover=["Songs"])
-        fig.update_xaxes(tickformat=".1f")
-        chart(fig, "reach", alt="Average country reach and song counts across four recurrence groups.")
+        fig.update_xaxes(tickformat=".1f", range=[0, recurrence["Average countries"].max() * 1.9])
+        chart(fig, "reach", 300, horizontal=True, alt="Average country reach and song counts across four recurrence groups.")
         values_table(recurrence.assign(**{"Average countries": recurrence["Average countries"].map("{:.2f}".format)}))
 
     outcomes = result["outcomes"]
@@ -330,14 +379,14 @@ def analysis(result):
     with section(6, "Can songs improve after their first observed appearance?",
                  "A song–country pair is one song’s observed performance in one country. Compare its first and strongest sampled ranks for pairs with at least two sampled dates.",
                  f"{improved} of {pair_count} pairs ({outcomes.Share.iloc[0]:.1%}) reached a stronger rank later. The first observed rank was already the observed best in the other {outcomes.Pairs.iloc[1]} pairs.",
-                 "A first sampled rank can understate a song’s eventual observed peak. A better later rank identifies a change across snapshots, with intervening movement unknown."):
-        fig = horizontal_bars(outcomes, "Pairs", "Outcome", labels=[
+                 "A first sampled rank can understate a song’s eventual observed peak. A better later rank identifies a change across snapshots, with intervening movement unknown.",
+                 figure=f"{outcomes.Share.iloc[0]:.1%} / {outcomes.Share.iloc[1]:.1%}", accent=EMERALD):
+        fig = horizontal_bars(outcomes, "Pairs", "Outcome", colors=[EMERALD, "#A69BC5"], labels=[
             f"{count} ({share:.1%})" for count, share in zip(outcomes.Pairs, outcomes.Share)
         ])
-        fig.update_traces(marker_color=["#80D9A5", "#A6A8B3"])
-        fig.update_xaxes(range=[0, max(outcomes.Pairs) * 1.55])
+        fig.update_xaxes(range=[0, max(outcomes.Pairs) * 1.9])
         fig.update_yaxes(tickmode="array", tickvals=outcomes.Outcome, ticktext=["Improved<br>later", "First rank<br>stayed best"])
-        chart(fig, "entry", 235, alt="Counts and percentages of song–country pairs grouped by whether their rank improved later.")
+        chart(fig, "entry", 235, horizontal=True, alt="Of 133 eligible song–country pairs, 72 improved and 61 had already reached their best observed rank.")
         values_table(outcomes.assign(Share=outcomes.Share.map("{:.1%}".format)))
 
     st.divider()
@@ -368,15 +417,15 @@ def explorer(result):
     for column, label, value in zip(st.columns(3), (
         "Observed chart dates", "Country charts reached", "Most dates in one country",
     ), (int(summary.dates), int(summary.countries), int(top.dates))):
-        column.metric(label, value)
-    left, right = st.columns([1.45, 1], gap="large")
+        column.metric(label, value, border=True)
+    left, right = st.columns([1.7, 1], gap="medium")
     with left:
         display = markets.rename(columns={"dates": "Observed dates", "share": "Footprint share"})
-        fig = horizontal_bars(display, "Observed dates", "Country")
+        fig = horizontal_bars(display, "Observed dates", "Country", colors=TEAL)
         fig.update_traces(width=.36 if len(display) <= 2 else .55, customdata=display[["Footprint share"]],
                           hovertemplate="%{y}<br>%{x} observed dates<br>%{customdata[0]:.1%} of country–date appearances<extra></extra>")
         fig.update_xaxes(dtick=max(1, int(top.dates) // 6))
-        chart(fig, "explorer", max(220, 87 + 29 * len(markets)),
+        chart(fig, "explorer", max(240, 87 + 32 * len(markets)), horizontal=True,
               alt=f"{top.Country} had {quantified(top.dates, 'observed date')} for {selected}.")
         values_table(display[["Country", "Observed dates", "Footprint share"]].assign(
             **{"Footprint share": display["Footprint share"].map("{:.1%}".format)}

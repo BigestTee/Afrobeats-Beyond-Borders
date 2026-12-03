@@ -5,3 +5,5 @@ backgroundColor = "#101014"
 secondaryBackgroundColor = "#1B1822"
 textColor = "#F7F3FA"
 font = "sans-serif"
+metricValueFontSize = "3rem"
+metricValueFontWeight = 650

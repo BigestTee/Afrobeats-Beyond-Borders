@@ -290,7 +290,7 @@ def analysis(result):
         implication = "Nigeria is a fixed comparison market. The analysis did not independently code artist nationalities or home markets."
     with section(2, "Do collaborations help songs reach more markets?",
                  f"The chart compares the middle value in each group. Spotify metadata verified artist credits for all {result['coverage']['verified_ids']} matched IDs. A band billed under one name counts as one artist credit.",
-                 finding, implication, figure=f"{single:g} / {multiple:g}", accent=TEAL):
+                 finding, implication, figure=f"{single:g} / {multiple:g}", accent=WHITE):
         st.radio("Compare by", list(measures), horizontal=True, key="credit-measure")
         credit_colors = {"One artist credit": LAVENDER, "Multiple artist credits": TEAL}
         if medians.Median.eq(0).all():
@@ -298,13 +298,14 @@ def analysis(result):
             st.table(styled, hide_index=True, alt="Both billing groups have a median of zero countries outside Nigeria")
             st.caption("The median is zero for both groups.")
         else:
-            fig = px.bar(medians, x="Billing", y="Median", color="Billing", text="Median",
-                         color_discrete_map=credit_colors,
-                         hover_data=["Songs"], barmode="group")
-            fig.update_traces(textposition="outside", cliponaxis=False, width=.52)
+            fig = px.bar(medians, x="Billing", y="Median", text="Median", hover_data=["Songs"])
+            fig.update_traces(marker_color=medians.Billing.map(credit_colors), textposition="outside",
+                              cliponaxis=False, width=.52)
             fig.update_xaxes(title=None, tickmode="array", tickvals=medians.Billing,
                             ticktext=[f"{name.split(' artist')[0]} credit<br>{n} songs" for name, n in zip(medians.Billing, medians.Songs)])
-            fig.update_yaxes(title="Median", range=[0, max(1.5, medians.Median.max() * 1.25)], tick0=0, dtick=1, tickformat="d")
+            largest_median = medians.Median.max()
+            fig.update_yaxes(title="Median", range=[0, max(1.5, largest_median * 1.25)],
+                             tick0=0, dtick=2 if largest_median > 4 else 1, tickformat="d")
             chart(fig, "credits", alt=f"Median {measure.lower()} by billing group. One credit: {single:g}. Multiple credits: {multiple:g}.")
             values_table(medians)
 
@@ -340,7 +341,7 @@ def analysis(result):
         fig.update_yaxes(dtick=1, range=[0, points.dates.max() + .35])
         fig.update_layout(hovermode="x")
         chart(fig, "lifecycle", alt=f"{track} appeared on up to {points.dates.max()} sampled dates in a single month.")
-        st.caption("Striped gold bars mark every month tied for the highest recorded count. Sampling varies by month. These counts measure observed appearances, while rank and popularity are separate measures.")
+        st.caption("Striped gold marks the highest monthly count, including ties. Counts measure sampled appearances. Rank and popularity are separate measures.")
         st.caption("Chart dates are unevenly sampled. Months without recorded appearances may lack observations, and recurring appearances do not establish continuous chart presence.")
         values_table(points.assign(month=points.month.dt.strftime("%b %Y")).rename(columns={
             "month": "Month", "dates": "Sampled dates with appearances"}))
@@ -368,7 +369,7 @@ def analysis(result):
                  figure=f"ρ = {rho:.2f}", accent=CORAL):
         recurrence = recurrence_groups(tracks)
         fig = horizontal_bars(recurrence, "Average countries", "Observed dates", colors=[LAVENDER, BLUE, TEAL, CORAL],
-                              labels=[f"{avg:.1f} · {n} songs" for avg, n in zip(recurrence["Average countries"], recurrence.Songs)], hover=["Songs"])
+                              labels=[f"{avg:.2f} · {n} songs" for avg, n in zip(recurrence["Average countries"], recurrence.Songs)], hover=["Songs"])
         fig.update_xaxes(tickformat=".1f", range=[0, recurrence["Average countries"].max() * 1.9])
         chart(fig, "reach", 300, horizontal=True, alt="Average country reach and song counts across four recurrence groups.")
         values_table(recurrence.assign(**{"Average countries": recurrence["Average countries"].map("{:.2f}".format)}))
@@ -380,7 +381,7 @@ def analysis(result):
                  "A song–country pair is one song’s observed performance in one country. Compare its first and strongest sampled ranks for pairs with at least two sampled dates.",
                  f"{improved} of {pair_count} pairs ({outcomes.Share.iloc[0]:.1%}) reached a stronger rank later. The first observed rank was already the observed best in the other {outcomes.Pairs.iloc[1]} pairs.",
                  "A first sampled rank can understate a song’s eventual observed peak. A better later rank identifies a change across snapshots, with intervening movement unknown.",
-                 figure=f"{outcomes.Share.iloc[0]:.1%} / {outcomes.Share.iloc[1]:.1%}", accent=EMERALD):
+                 figure=f"{outcomes.Share.iloc[0]:.1%} / {outcomes.Share.iloc[1]:.1%}", accent=WHITE):
         fig = horizontal_bars(outcomes, "Pairs", "Outcome", colors=[EMERALD, "#A69BC5"], labels=[
             f"{count} ({share:.1%})" for count, share in zip(outcomes.Pairs, outcomes.Share)
         ])
@@ -424,7 +425,7 @@ def explorer(result):
         fig = horizontal_bars(display, "Observed dates", "Country", colors=TEAL)
         fig.update_traces(width=.36 if len(display) <= 2 else .55, customdata=display[["Footprint share"]],
                           hovertemplate="%{y}<br>%{x} observed dates<br>%{customdata[0]:.1%} of country–date appearances<extra></extra>")
-        fig.update_xaxes(dtick=max(1, int(top.dates) // 6))
+        fig.update_xaxes(dtick=max(1, (int(top.dates) + 4) // 5))
         chart(fig, "explorer", max(240, 87 + 32 * len(markets)), horizontal=True,
               alt=f"{top.Country} had {quantified(top.dates, 'observed date')} for {selected}.")
         values_table(display[["Country", "Observed dates", "Footprint share"]].assign(
